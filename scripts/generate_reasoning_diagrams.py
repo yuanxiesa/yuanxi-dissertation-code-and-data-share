@@ -103,13 +103,15 @@ def main():
             diagrams += ("chapter-7-python-script",)
         for name in diagrams:
             source = SOURCES / f"{name}.tex"
-            if args.v4 and name in ("awareness", "review", "introduction-only"):
+            if args.v4 and name in ("awareness", "review", "introduction-only", "chapter-7-scoped-to-other-steps"):
                 source = SOURCES / f"{name}-v4.tex"
+            elif args.v4 and name == "chapter-7-boltzmann":
+                source = SOURCES / "chapter-7-averaging-citation-scope.tex"
             elif double_arrows and name == "chapter-7-boltzmann":
                 source = SOURCES / "chapter-7-boltzmann-v3.tex"
             standalone = source.stem.endswith("-v4") or source.stem in (
                 "chapter-7-boltzmann-v3", "chapter-7-background-citation",
-                "chapter-7-python-script",
+                "chapter-7-python-script", "chapter-7-averaging-citation-scope",
             )
             if alternate and not standalone:
                 contents, removed = re.subn(

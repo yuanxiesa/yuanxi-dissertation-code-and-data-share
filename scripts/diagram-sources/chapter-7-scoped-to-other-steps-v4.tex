@@ -1,0 +1,30 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{attackred}{HTML}{B71919}
+\begin{document}
+\begin{tikzpicture}[
+  font=\Large,
+  claim/.style={draw,line width=1.2pt,rounded corners=9pt,
+    minimum width=3.1cm,minimum height=1.35cm,inner xsep=11pt},
+  inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+    double=white,double distance=1.5pt},
+  conjunction/.style={draw,circle,line width=1pt,inner sep=3.5pt}
+]
+\node[claim,draw=attackred,fill=attackred!8]
+  (other) at (0,2.85) {$\neg\mathrm{CitationScopedTo}(y,x,w)$};
+\node[claim] (cite) at (-5,0) {$\mathrm{Cite}(y,x)$};
+\node[claim] (use) at (0,0) {$\mathrm{Use}(y,w)$};
+\node[claim] (unreliable) at (5,2.85) {$\mathrm{U}(w)$};
+\node[conjunction] (joint) at (5,0) {$\land$};
+\node[claim] (propagation) at (9.4,0) {$\mathrm{UP}(w,y)$};
+\draw[inference,attackred] (other.south) --
+  node[right=6pt,font=\itshape] {undermines} (0,.86);
+\draw[inference] (cite.east) --
+  node[below=5pt] {$r_{2a}(y,x)$} (use.west);
+\draw[line width=1pt] (use.east) -- (joint.west);
+\draw[line width=1pt] (unreliable.south) -- (joint.north);
+\draw[inference] (joint.east) --
+  node[below=5pt] {$r_{2b}(y,w)$} (propagation.west);
+\end{tikzpicture}
+\end{document}

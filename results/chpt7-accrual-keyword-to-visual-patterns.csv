@@ -91,12 +91,22 @@ Medium,2,1,1,0,1,"Under the revised accrual rule, this publication moves from pr
 - Affected-step hit. It flags direct support for Use(y,w), where w is the affected component. If the citation scope is confirmed, Use(y,w) and U(w) jointly support the defeasible inference to UP(w,y).
 - Protocol-level hit. It flags support for Use(y,x), where x is the protocol. That gives an indirect, defeasible reason to infer use of w. The affected-step hit already sets the provisional tier.
 - Two other-step hits. If confirmed, they exclude w from the scope of their own citation occurrences. They leave intact the direct support from a separate citation scoped to w.",High,Model learned the preference to affected-step hit,
-Medium,3,0,0,1,1,,,,
-Medium,4,0,0,1,1,,,,
-Medium,4,1,0,0,1,,,,
-Medium,5,2,0,0,1,,,,
-Medium,8,0,0,1,1,,,,
-Medium,10,3,0,0,1,,,,
+Medium,3,0,0,1,1,"Provisional medium risk. In this one publication, three keyword hits point to other steps. There are zero hits for the affected step or for the protocol as a whole. One citation context contains no keyword hits and contributes a default inference, so whether that citation covers the affected step or script remains unresolved.
+
+The three other-step hits cannot resolve the scope of that separate citation. Under the Chapter 7 accrual rules, this keeps the rating at Medium pending a reading of the no-hit context. If that context confirms use of the affected step, the review rule supports High risk. If it confirms that the citation excludes the affected step, it supports Negligible risk. Chapter 7 accrual review.",Medium,"NA, agree",
+Medium,4,0,0,1,1,"Provisional medium risk. The four keyword hits in this publication point to other steps. There are zero affected-step or protocol-level hits. One citation context has no keyword hits and contributes a default inference, leaving open whether that citation covers the affected step or script.",Medium,"NA, agree",
+Medium,4,1,0,0,1,"The table shows Medium under the original accrual rule because this publication has both other-step hits (5) and affected-step hits (2). There are zero protocol-level hits and zero default inferences, so the mixed keyword pattern accounts for the rating.
+
+Under the updated review rule, this row warrants provisional High risk. One affected-step hit is sufficient to flag potential use of the affected step or script. The five other-step hits point to other operations and can coexist with that use. Review the two affected-step hits to see whether either citation actually attributes use of the affected step or script. If both merely mention it, reassess from the remaining citation contexts. Chapter 7 accrual review",High,Model learned the preference to affected-step hit,
+Medium,5,2,0,0,1,"The original rule assigns Medium because the publication has a mix of keyword cues: five hits point to other steps and two point to the affected step. The rule classifies by which types of cues are present, so the five-to-two count is irrelevant to the rating.
+
+Under the updated review rule, the same row warrants provisional High risk. Either affected-step hit could indicate that the publication used the affected step or script. A publication can use other steps alongside it, so the five other-step hits do not offset that evidence. Check the two affected-step hits in context to see whether either citation describes actual use. Chapter 7 accrual review",High,Model learned the preference to affected-step hit,
+Medium,8,0,0,1,1,"Medium reflects one unresolved citation context in this publication. Eight keyword hits point to other steps, while zero hits point to the affected step or the protocol as a whole. The one default inference comes from a context with no keyword hits, so whether that citation covers the affected step or script remains open.
+
+The rule evaluates each citation context independently. Even eight other-step hits elsewhere leave the scope of the no-hit context unresolved. Confirming affected-step use would support High risk. Confirming that all citation contexts exclude it would support Negligible risk.",Medium,"NA, agree",
+Medium,10,3,0,0,1,"The table shows Medium under the original rule because this publication has both other-step hits (10) and affected-step hits (3). The presence of both categories triggers the rating. There are zero protocol-level hits and zero default inferences.
+
+Under the updated review rule, this row warrants provisional High risk. A single affected-step hit is enough to flag possible use of the affected step or script. The ten other-step hits can coexist with that use because a publication can use several steps. Review the three affected-step hits in context to see whether any citation describes actual use. Chapter 7 accrual review",High,Model learned the preference to affected-step hit,
 Negligible risk subtotal,,,,,26,,,,
 Negligible risk,2,0,0,0,11,,Negligible risk,,
 Negligible risk,3,0,0,0,10,,Negligible risk,,

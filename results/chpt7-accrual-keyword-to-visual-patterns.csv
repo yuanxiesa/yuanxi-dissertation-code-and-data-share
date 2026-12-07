@@ -1,0 +1,106 @@
+Provisional risk,Other-step hits,Affected-step hits,Protocol-level hits,Default inferences,Publications,LLM provisional reasoning,Human risk assessent,Human questioning,LLM reply
+High subtotal,,,,,6,,,,
+High,0,1,0,1,3,,High,,
+High,0,3,0,0,2,,High,,
+High,0,2,0,0,1,,High,,
+Medium subtotal,,,,,38,,,,
+Medium,0,0,0,2,5,"Version 1 assigns medium risk because each of the five publications has two citation contexts with no keyword hits. Each such context contributes one default inference, which leaves open whether the authors used the affected step or script.
+
+High risk requires an affected-step hit. Negligible risk requires other-step hits in every context. With zero hits in all three keyword categories, these publications fall into the medium tier. The two default inferences represent two unresolved contexts. They do not increase the estimate by accumulating evidence of use.",Medium,"NA, agree",
+Medium,1,0,0,1,4,"This row is provisionally medium because one citation context has an other-step hit and the other has no keyword hit. Even if the first citation is confirmed to cover only an unaffected operation, that tells us nothing about the scope of the second citation. Its default inference marks an open question about use of the affected step.
+
+For human review, IÕd let the second context determine the outcome once the first contextÕs scope is confirmed:
+
+- Negligible if the second citation is also confined to an unaffected step or serves only as background.
+- Medium if the second citation leaves use of the affected step unresolved.
+- High if the second citation establishes use of the affected step or script. The separately scoped other-step citation gives no reason to discount that evidence.",Medium,"NA, agree",
+Medium,1,1,0,0,3,Medium is appropriate when the relevance of the two cues is unresolved. An affected-step hit flags possible use of the affected step. An other-step hit flags a possible limit on what the citation covers. The count alone cannot establish whether that limit applies to the citation that appears to support use.,High,"One citation context scoped to the affected step is enough. I don't see how this reasoning works. Please see the two defeasible reasoning figures to understand it. it is about which one overules the other Use(y,w) or \neg Use(y,w). Check Prakken's work on structured argumentation framework","One citation scoped to the affected step is enough to support Use(y,w). I treated the other-step hit as a reason to keep the publication at medium without first asking whether the argument for ÂUse(y,w) survives.
+
+In the Chapter 7 figures, the affected-step citation supports Use(y,w) defeasibly. The other-step rule b_ supports the opposite conclusion, ÂUse(y,w). When separate citation occurrences establish the two scopes, the chapterÕs strict exception undercuts b_. It blocks the inference from Òthis citation covers another operationÓ to Òthe publication did not use w.Ó The affected-step citation still supports use, and that conclusion can combine with U(w) in the propagation inference. Under this interaction, the assessment is high risk. Chapter 7 interaction figure source
+
+That distinction follows PrakkenÕs framework. A rebuttal attacks a defeasible conclusion by supporting its opposite. Whether that attack succeeds as a defeat can depend on argument preference. An undercut attacks the applicability of the defeasible rule itself and succeeds independently of preference. Here, the strict exception defeats the argument for non-use by undercutting its rule. Prakken (2010), ¤3.3 (https://webspace.science.uu.nl/~prakk101/pubs/aspicAF.pdf)
+
+So for the one other-step hit + one affected-step hit row, medium is the keyword-stage estimate because the counts leave the defeat relation unresolved. Once the separate scopes are established and the exception applies, one affected-step citation is enough for high risk."
+Medium,0,0,0,3,2,"Provisional medium risk, for the same reason as the row with two default inferences. Each of these two publications has three citation contexts with no keyword hits. The default citation-to-use inferences leave open whether the authors used the specific affected step or script w. Having three such inferences leaves that question unresolved.",Medium,"NA, agree",
+Medium,1,0,1,0,2,"The assessment asks whether publication y could inherit unreliability through the affected step or script w in protocol x. In the v4 reasoning, propagation through w requires both use and unreliability of that component:
+
+r_{2b}(y,w):  Use(y,w)_ U(w) _ UP(w,y).
+
+The two hits bear on this argument in different ways.
+
+- The protocol-level hit flags a citation that may support Use(y,x). Together with U(x), protocol use can support UP(x,y). The current chapter has no r_ linking protocol use to component use. The authors can use protocol x while omitting or replacing w, so Use(y,x) cannot defeat ÂUse(y,w).
+- The other-step hit flags a possible application of u_, which derives ÂUse(y,w) from evidence that the citation excludes w. The keyword itself identifies an operation mentioned in the context. Human review must establish that the citation is actually scoped to that operation and determine how far the evidence supports non-use. A citation confined to another step can exclude w from that occurrence while leaving open whether the authors used w elsewhere in the publication.
+
+Medium follows because the use premise remains open. The protocol-level cue supplies no direct argument for Use(y,w), so there is no basis for high risk at this stage. The other-step cue supplies insufficient evidence for publication-wide ÂUse(y,w), so there is also no basis for negligible risk. This is why the pattern differs from other-step + affected-step: one independently scoped citation to w can supply the direct use argument missing here.",Medium,"NA, agree",
+Medium,1,0,1,1,2,"Provisional medium risk is appropriate for one other-step hit, one protocol-level hit, and one default inference. The pattern gives an indirect reason to infer use of the affected step w, a possible reason to infer non-use, and a citation context whose scope remains open.
+
+- Protocol-level hit. If confirmed, the citation supports Use(y,x), where x is the protocol. Protocol use gives a defeasible reason to infer Use(y,w). The authors may have omitted or replaced w, so Use(y,x) remains compatible with ÂUse(y,w).
+- Other-step hit. If review establishes that u_ applies, it supports ÂUse(y,w). That conclusion can rebut the inferred Use(y,w) while leaving Use(y,x) intact. The keyword alone leaves open whether the citation scope warrants that inference.
+- Default inference. The no-hit context leaves another citation to examine. It could independently support use of w, concern an unaffected operation, or serve as background. Its lack of keyword hits leaves those possibilities open.
+
+The propagation argument needs Use(y,w) together with U(w). Medium reflects that the evidence has yet to settle the use premise. High is warranted if a use argument survives defeat, and one independently scoped affected-step citation can supply that argument. Negligible is warranted if the non-use argument prevails at the publication level, including after review of the no-hit context.",Medium,"NA, agree",
+Medium,2,0,1,0,2,"Provisional medium risk is appropriate because the two other-step hits and the protocol-level hit leave open whether the publication used the affected component w. 
+
+- One protocol-level hit flags support for Use(y,x). Protocol use gives a defeasible reason to infer Use(y,w), since the authors may have omitted or replaced w. If an argument for ÂUse(y,w) prevails, Use(y,x) can still stand.
+- Two other-step hits flag possible grounds for applying u_ to infer ÂUse(y,w). The two hits could describe the same operation in one citation context, so their count alone cannot establish two independent arguments or give non-use priority. Review must determine what the citations actually exclude and whether that exclusion supports non-use across the publication.
+
+- Zero default inferences means every context had a keyword hit. The unresolved issue here is the scope and force of the matched cues. There is also no direct affected-step hit.",Medium,"NA, agree",
+Medium,2,1,0,0,2,"Provisional medium risk for these two publications. Unlike the preceding protocol-level pattern, the affected-step hit flags a possible direct argument for Use(y,w). The two other-step hits flag possible grounds for inferring ÂUse(y,w) via u_. The counts alone leave open which arguments the citation scopes actually support.",High,"That's intersting. what about one evidece of Use(y,w) overrules two other evidence of \neg Use(y,w)","Right. I treated the two other-step citations as though they might supply independent evidence of publication-wide non-use. Their scope only tells us what each citation supports.
+
+If one citation is confirmed to be scoped to w and the other two are confirmed to be scoped to other steps, the publication is high risk under the accrual rule weÕre discussing. The first citation supports Use(y,w). The other two exclude w from their own scope and leave that support intact. The row is provisional medium at the keyword stage because those scopes still need to be confirmed."
+Medium,2,1,0,1,2,"Provisional medium risk for these two publications. The affected-step hit could provide direct support for Use(y,w), but the citation scope still needs to be confirmed.
+
+- One affected-step hit flags a citation that may be scoped to w. If review confirms that scope, one citation is enough for high risk. With U(w) as the other premise, Use(y,w) supports the defeasible inference to UP(w,y) via r_{2b}.
+- Two other-step hits flag citations that may be scoped to unaffected operations. Once confirmed, those scopes exclude w from the corresponding occurrences. They leave intact the support from a separate citation scoped to w.
+- One default inference marks a context with no keyword hit. Its scope remains open. It could independently support use of w, concern another operation, or serve as background. There is no protocol-level hit in this pattern.
+
+The default context matters most if the affected-step hit fails the scope check. The default context could still supply the one affected-step citation needed for high risk. If it leaves use unresolved, keep medium. Negligible is appropriate if the full review supports non-use of w.",High,I still think one affected-step hit is sufficient (for high risk). What do you think?,"I agree. One affected-step hit is sufficient for provisional high risk. It flags a direct argument for Use(y,w), which, together with U(w), supports the defeasible inference to propagation through w. Other-step hits limit what their own citations support, and a no-hit context leaves its scope open. Neither defeats the direct argument.
+
+IÕd therefore move both patterns with two other-step hits and one affected-step hit to provisional high risk, with or without the default inference. Human review would check whether the affected-step hit actually attributes use of w to the cited method. If it merely mentions w, IÕd reassess the tier using the remaining evidence."
+Medium,0,0,1,5,1,"Provisional medium risk for this publication. The protocol-level hit supports a defeasible inference of protocol use, while use of the affected step remains unresolved across the citation contexts.
+
+- One protocol-level hit flags support for Use(y,x). Protocol use gives an indirect, defeasible reason to infer Use(y,w), since the authors may have omitted or replaced w. The row contains zero affected-step hits, so the rule that one such hit is sufficient for provisional high risk does not apply.
+- Five default inferences correspond to five contexts with no keyword hits. Each leaves its citation scope open. Their number alone adds no direct support for Use(y,w), but any one of them could establish affected-step use on review.
+- Zero other-step hits means the keyword pass found no cue for applying u_ to support ÂUse(y,w). The available evidence therefore gives no basis for negligible risk.",Medium,"NA, agree",
+Medium,0,0,2,0,1,"Provisional medium risk. Two protocol-level hits can reinforce the case for Use(y,x) if they come from independent citation contexts. If they occur in the same context, they may flag the same argument twice. Either way, the scope is still protocol-level.
+
+From Use(y,x), we can infer Use(y,w) defeasibly. Even strong evidence of protocol use leaves open whether the authors omitted or replaced the affected step. Two protocol-level hits therefore give no direct affected-step cue of the kind we agreed was sufficient for provisional high risk.
+
+There are also no other-step hits pointing toward ÂUse(y,w), so the keyword evidence gives no basis for negligible risk. The absence of default inferences means all contexts had keyword hits. It does not resolve the scope of those hits. The second protocol-level hit may strengthen the protocol-use premise, but it does not change the provisional tier.",Medium,"NA, agree",
+Medium,1,0,0,2,1,"Provisional medium risk. This is the same reasoning as for one other-step hit plus one default inference. The additional no-hit context gives us another citation to review without changing the provisional tier.
+
+The other-step hit flags a citation that may exclude w from its scope. Even if that scope is confirmed, it does not establish publication-wide ÂUse(y,w), because either of the two no-hit contexts could independently support Use(y,w). With zero affected-step hits, there is also no direct keyword cue for high risk. There are no protocol-level hits supplying indirect support for step use.",Medium,"NA, agree",
+Medium,1,2,0,0,1,"Under the rule we agreed on, this row moves from provisional medium to provisional high risk.
+
+One affected-step hit is enough to flag a direct argument for Use(y,w). The second hit may point to another citation occurrence or repeat the cue within the same context. Either way, the threshold is already met. The other-step hit indicates a potentially narrower citation scope. If confirmed, it excludes w from that occurrence and leaves intact any independent citation evidence for Use(y,w).
+
+There are no protocol-level hits or default inferences in this row. The high rating rests on the affected-step cue: if review confirms that at least one hit attributes use of w to the cited method, Use(y,w) and U(w) jointly support the defeasible inference to propagation. If neither hit survives that scope check, reassess the rating from the remaining evidence.",High,Model learned the preference to affected-step hit,
+Medium,1,2,0,4,1,"This publication moves from provisional medium to provisional high risk under the rule we agreed on. One affected-step hit is sufficient, so the second hit is not needed to reach the high tier.
+
+- Two affected-step hits flag possible direct support for Use(y,w). They may occur in the same citation context. Human review only needs to confirm that at least one citation attributes use of the affected component w to the cited method.
+- One other-step hit flags a citation that may exclude w from its own scope. If it belongs to a separate occurrence, that scope leaves intact the direct support for Use(y,w).
+- Four default inferences correspond to four contexts with no keyword hits. Their scopes remain open. They provide no affirmative evidence for ÂUse(y,w) and leave the provisional tier unchanged. There is no protocol-level hit.",High,Model learned the preference to affected-step hit,
+Medium,2,0,0,1,1,"Keep provisional medium risk. This follows the same reasoning as the earlier pattern with one other-step hit and one default inference. The second other-step hit adds a cue to inspect, but the no-hit context still leaves affected-step use unresolved.
+
+Even if both hits are confirmed to concern unaffected operations, they only exclude w from the scope of those citation occurrences. They leave open whether the no-hit context independently supports Use(y,w). With zero affected-step hits, the threshold for provisional high risk has not been met. With zero protocol-level hits, there is also no protocol-level cue giving indirect support for step use.",Medium,"NA, agree",
+Medium,2,1,0,2,1,"Under the revised accrual rule, this row moves from provisional medium to provisional high risk. One affected-step hit is sufficient, even with two other-step hits and two default inferences.
+
+The affected-step hit flags direct support for Use(y,w). The other-step hits flag citations whose scope may exclude w from those occurrences. They leave intact any independent support for use of w. The two default inferences come from contexts with no keyword hits and leave their scopes open. There is no protocol-level hit, so the high rating rests on the direct affected-step cue.",High,Model learned the preference to affected-step hit,
+Medium,2,1,1,0,1,"Under the revised accrual rule, this publication moves from provisional medium to provisional high risk. The one affected-step hit is sufficient.
+
+- Affected-step hit. It flags direct support for Use(y,w), where w is the affected component. If the citation scope is confirmed, Use(y,w) and U(w) jointly support the defeasible inference to UP(w,y).
+- Protocol-level hit. It flags support for Use(y,x), where x is the protocol. That gives an indirect, defeasible reason to infer use of w. The affected-step hit already sets the provisional tier.
+- Two other-step hits. If confirmed, they exclude w from the scope of their own citation occurrences. They leave intact the direct support from a separate citation scoped to w.",High,Model learned the preference to affected-step hit,
+Medium,3,0,0,1,1,,,,
+Medium,4,0,0,1,1,,,,
+Medium,4,1,0,0,1,,,,
+Medium,5,2,0,0,1,,,,
+Medium,8,0,0,1,1,,,,
+Medium,10,3,0,0,1,,,,
+Negligible risk subtotal,,,,,26,,,,
+Negligible risk,2,0,0,0,11,,Negligible risk,,
+Negligible risk,3,0,0,0,10,,Negligible risk,,
+Negligible risk,4,0,0,0,2,,Negligible risk,,
+Negligible risk,5,0,0,0,2,,Negligible risk,,
+Negligible risk,6,0,0,0,1,,Negligible risk,,
+Total,,,,,70,,,,

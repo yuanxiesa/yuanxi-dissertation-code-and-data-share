@@ -1,0 +1,1906 @@
+{
+  "publication_count": 70,
+  "context_count": 132,
+  "context_class_counts": {
+    "No hit": 44,
+    "Risk-elevating only": 18,
+    "Risk-reducing only": 51,
+    "Both": 19
+  },
+  "combinations_by_class_presence": [
+    {
+      "classes_present": [
+        "Risk-reducing only"
+      ],
+      "publication_count": 26
+    },
+    {
+      "classes_present": [
+        "Both"
+      ],
+      "publication_count": 10
+    },
+    {
+      "classes_present": [
+        "Risk-reducing only",
+        "No hit"
+      ],
+      "publication_count": 9
+    },
+    {
+      "classes_present": [
+        "No hit"
+      ],
+      "publication_count": 7
+    },
+    {
+      "classes_present": [
+        "Risk-elevating only"
+      ],
+      "publication_count": 4
+    },
+    {
+      "classes_present": [
+        "Risk-elevating only",
+        "No hit"
+      ],
+      "publication_count": 4
+    },
+    {
+      "classes_present": [
+        "Both",
+        "No hit"
+      ],
+      "publication_count": 3
+    },
+    {
+      "classes_present": [
+        "Risk-elevating only",
+        "Risk-reducing only",
+        "No hit"
+      ],
+      "publication_count": 2
+    },
+    {
+      "classes_present": [
+        "Risk-elevating only",
+        "Both"
+      ],
+      "publication_count": 1
+    },
+    {
+      "classes_present": [
+        "Risk-elevating only",
+        "Risk-reducing only"
+      ],
+      "publication_count": 1
+    },
+    {
+      "classes_present": [
+        "Risk-elevating only",
+        "Risk-reducing only",
+        "Both"
+      ],
+      "publication_count": 1
+    },
+    {
+      "classes_present": [
+        "Risk-reducing only",
+        "Both"
+      ],
+      "publication_count": 1
+    },
+    {
+      "classes_present": [
+        "Risk-reducing only",
+        "Both",
+        "No hit"
+      ],
+      "publication_count": 1
+    }
+  ],
+  "combinations": [
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 1,
+        "Both": 0,
+        "No hit": 0
+      },
+      "publication_count": 21,
+      "publications": [
+        {
+          "doi": "10.1002/chem.201602242",
+          "citation": "Chini et al. (2016)",
+          "card": "003_10.1002_chem.201602242.png",
+          "contexts": [
+            {
+              "context_id": "CC14",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "MAE",
+                "MAE"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1002/ejoc.201901363",
+          "citation": "Tzirakis et al. (2019)",
+          "card": "005_10.1002_ejoc.201901363.png",
+          "contexts": [
+            {
+              "context_id": "CC22",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "intercept",
+                "slope",
+                "intercept",
+                "slope"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1002/mrc.4818",
+          "citation": "Alvarenga et al. (2019)",
+          "card": "006_10.1002_mrc.4818.png",
+          "contexts": [
+            {
+              "context_id": "CC31",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "Scaling",
+                "slope"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1007/s13659-019-0203-4",
+          "citation": "Xu et al. (2019)",
+          "card": "009_10.1007_s13659-019-0203-4.png",
+          "contexts": [
+            {
+              "context_id": "CC64",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1007/s13659-020-00248-y",
+          "citation": "Su et al. (2020)",
+          "card": "010_10.1007_s13659-020-00248-y.png",
+          "contexts": [
+            {
+              "context_id": "CC65",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1007/s13659-022-00342-3",
+          "citation": "Zhang et al. (2022)",
+          "card": "011_10.1007_s13659-022-00342-3.png",
+          "contexts": [
+            {
+              "context_id": "CC66",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.aca.2019.01.023",
+          "citation": "Zhu et al. (2019)",
+          "card": "012_10.1016_j.aca.2019.01.023.png",
+          "contexts": [
+            {
+              "context_id": "CC70",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.fitote.2020.104529",
+          "citation": "Zhang et al. (2020)",
+          "card": "016_10.1016_j.fitote.2020.104529.png",
+          "contexts": [
+            {
+              "context_id": "CC90",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.molstruc.2018.11.085",
+          "citation": "Alvarenga et al. (2019)",
+          "card": "019_10.1016_j.molstruc.2018.11.085.png",
+          "contexts": [
+            {
+              "context_id": "CC118",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "Scaling",
+                "slope",
+                "intercept"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.molstruc.2020.128157",
+          "citation": "Carneiro et al. (2020)",
+          "card": "021_10.1016_j.molstruc.2020.128157.png",
+          "contexts": [
+            {
+              "context_id": "CC121",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "Scaling",
+                "slope",
+                "intercept"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/s1875-5364(19)30120-7",
+          "citation": "Hu et al. (2019)",
+          "card": "028_10.1016_s1875-5364_19_30120-7.png",
+          "contexts": [
+            {
+              "context_id": "CC69",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.9b00917",
+          "citation": "Wakamatsu et al. (2020)",
+          "card": "042_10.1021_acs.jnatprod.9b00917.png",
+          "contexts": [
+            {
+              "context_id": "CC238",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.9b01108",
+          "citation": "Rangel-Grimaldo et al. (2020)",
+          "card": "043_10.1021_acs.jnatprod.9b01108.png",
+          "contexts": [
+            {
+              "context_id": "CC239",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "conformational search",
+                "geometry optimization",
+                "density functional theory",
+                "DFT",
+                "GIAO"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.joc.0c02214",
+          "citation": "Zu et al. (2021)",
+          "card": "044_10.1021_acs.joc.0c02214.png",
+          "contexts": [
+            {
+              "context_id": "CC241",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.joc.5b00421",
+          "citation": "Olankitwanit et al. (2015)",
+          "card": "046_10.1021_acs.joc.5b00421.png",
+          "contexts": [
+            {
+              "context_id": "CC244",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "DFT",
+                "R2"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.macromol.7b01692",
+          "citation": "Zhou et al. (2017)",
+          "card": "048_10.1021_acs.macromol.7b01692.png",
+          "contexts": [
+            {
+              "context_id": "CC263",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "Density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.orglett.9b01248",
+          "citation": "Ndukwe et al. (2019)",
+          "card": "050_10.1021_acs.orglett.9b01248.png",
+          "contexts": [
+            {
+              "context_id": "CC272",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "GIAO",
+                "DFT",
+                "density functional theory"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/jacs.6b07268",
+          "citation": "Kou et al. (2016)",
+          "card": "051_10.1021_jacs.6b07268.png",
+          "contexts": [
+            {
+              "context_id": "CC280",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/jacs.7b07706",
+          "citation": "Kou et al. (2017)",
+          "card": "052_10.1021_jacs.7b07706.png",
+          "contexts": [
+            {
+              "context_id": "CC282",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1039/c8qo01007b",
+          "citation": "Yang et al. (2019)",
+          "card": "057_10.1039_c8qo01007b.png",
+          "contexts": [
+            {
+              "context_id": "CC315",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1080/14786419.2018.1509330",
+          "citation": "Banert and Tantillo (2019)",
+          "card": "062_10.1080_14786419.2018.1509330.png",
+          "contexts": [
+            {
+              "context_id": "CC340",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT",
+                "scaling"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 0,
+        "Both": 1,
+        "No hit": 0
+      },
+      "publication_count": 9,
+      "publications": [
+        {
+          "doi": "10.1016/j.bioorg.2020.104397",
+          "citation": "Yu et al. (2020)",
+          "card": "013_10.1016_j.bioorg.2020.104397.png",
+          "contexts": [
+            {
+              "context_id": "CC72",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "NMR chemical shift"
+              ],
+              "risk_reducing_hits": [
+                "DFT",
+                "basis set"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.heliyon.2019.e02518",
+          "citation": "Rouhani (2019)",
+          "card": "017_10.1016_j.heliyon.2019.e02518.png",
+          "contexts": [
+            {
+              "context_id": "CC92",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "NMR chemical shift"
+              ],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.8b00024",
+          "citation": "Mandelare et al. (2018)",
+          "card": "037_10.1021_acs.jnatprod.8b00024.png",
+          "contexts": [
+            {
+              "context_id": "CC219",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Python script"
+              ],
+              "risk_reducing_hits": [
+                "geometry optimization"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.8b00838",
+          "citation": "Era et al. (2019)",
+          "card": "039_10.1021_acs.jnatprod.8b00838.png",
+          "contexts": [
+            {
+              "context_id": "CC225",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "GIAO",
+                "PCM"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.9b00416",
+          "citation": "Neuhaus et al. (2019)",
+          "card": "040_10.1021_acs.jnatprod.9b00416.png",
+          "contexts": [
+            {
+              "context_id": "CC229",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "NMR chemical shift",
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.joc.2c01415",
+          "citation": "Salib et al. (2022)",
+          "card": "045_10.1021_acs.joc.2c01415.png",
+          "contexts": [
+            {
+              "context_id": "CC243",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "GIAO"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.orglett.2c02187",
+          "citation": "Chang et al. (2022)",
+          "card": "049_10.1021_acs.orglett.2c02187.png",
+          "contexts": [
+            {
+              "context_id": "CC268",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "NMR calculation"
+              ],
+              "risk_reducing_hits": [
+                "GIAO"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/jo501813d",
+          "citation": "Hilton et al. (2014)",
+          "card": "053_10.1021_jo501813d.png",
+          "contexts": [
+            {
+              "context_id": "CC288",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "conformational analysis",
+                "geometry optimization"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.3390/biomedicines10040839",
+          "citation": "Kang et al. (2022)",
+          "card": "066_10.3390_biomedicines10040839.png",
+          "contexts": [
+            {
+              "context_id": "CC367",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "NMR chemical shift"
+              ],
+              "risk_reducing_hits": [
+                "basis set"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 0,
+        "Both": 0,
+        "No hit": 2
+      },
+      "publication_count": 5,
+      "publications": [
+        {
+          "doi": "10.1016/j.molliq.2022.120342",
+          "citation": "Zhang et al. (2022)",
+          "card": "018_10.1016_j.molliq.2022.120342.png",
+          "contexts": [
+            {
+              "context_id": "CC100",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC101",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1038/nature23265",
+          "citation": "Wu et al. (2017)",
+          "card": "054_10.1038_nature23265.png",
+          "contexts": [
+            {
+              "context_id": "CC292",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC293",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1039/9781782623946-00369",
+          "citation": "Kikuchi and Komatsu (2017)",
+          "card": "055_10.1039_9781782623946-00369.png",
+          "contexts": [
+            {
+              "context_id": "CC298",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC401",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1039/d1qo00089f",
+          "citation": "Zhou et al. (2021)",
+          "card": "059_10.1039_d1qo00089f.png",
+          "contexts": [
+            {
+              "context_id": "CC324",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC325",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1371/journal.pone.0198321",
+          "citation": "Tanney et al. (2018)",
+          "card": "065_10.1371_journal.pone.0198321.png",
+          "contexts": [
+            {
+              "context_id": "CC357",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC358",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 1,
+        "Both": 0,
+        "No hit": 1
+      },
+      "publication_count": 5,
+      "publications": [
+        {
+          "doi": "10.1002/ejoc.201403457",
+          "citation": "Goossens et al. (2015)",
+          "card": "004_10.1002_ejoc.201403457.png",
+          "contexts": [
+            {
+              "context_id": "CC19",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "conformational search"
+              ]
+            },
+            {
+              "context_id": "CC20",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.molstruc.2019.01.052",
+          "citation": "Kasza et al. (2019)",
+          "card": "020_10.1016_j.molstruc.2019.01.052.png",
+          "contexts": [
+            {
+              "context_id": "CC119",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC120",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "GIAO"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.1c00738",
+          "citation": "Munsimbwe et al. (2022)",
+          "card": "033_10.1021_acs.jnatprod.1c00738.png",
+          "contexts": [
+            {
+              "context_id": "CC196",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            },
+            {
+              "context_id": "CC197",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1071/ch20125",
+          "citation": "Robertson et al. (2021)",
+          "card": "061_10.1071_ch20125.png",
+          "contexts": [
+            {
+              "context_id": "CC335",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC336",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.3390/plants8090301",
+          "citation": "Rob et al. (2019)",
+          "card": "068_10.3390_plants8090301.png",
+          "contexts": [
+            {
+              "context_id": "CC390",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC391",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "conformational search"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 2,
+        "Both": 0,
+        "No hit": 0
+      },
+      "publication_count": 5,
+      "publications": [
+        {
+          "doi": "10.1002/mrc.4959",
+          "citation": "Elias et al. (2020)",
+          "card": "007_10.1002_mrc.4959.png",
+          "contexts": [
+            {
+              "context_id": "CC35",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "basis set"
+              ]
+            },
+            {
+              "context_id": "CC36",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "basis set"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.5b00439",
+          "citation": "Era et al. (2015)",
+          "card": "034_10.1021_acs.jnatprod.5b00439.png",
+          "contexts": [
+            {
+              "context_id": "CC207",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT",
+                "GIAO"
+              ]
+            },
+            {
+              "context_id": "CC208",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "GIAO",
+                "PCM"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.8b00713",
+          "citation": "Forster et al. (2019)",
+          "card": "038_10.1021_acs.jnatprod.8b00713.png",
+          "contexts": [
+            {
+              "context_id": "CC223",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "MAE"
+              ]
+            },
+            {
+              "context_id": "CC224",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1039/c8nr06868b",
+          "citation": "Berardo et al. (2018)",
+          "card": "056_10.1039_c8nr06868b.png",
+          "contexts": [
+            {
+              "context_id": "CC311",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "MAE"
+              ]
+            },
+            {
+              "context_id": "CC312",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "MAE"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1039/c9qo00281b",
+          "citation": "Xu et al. (2019)",
+          "card": "058_10.1039_c9qo00281b.png",
+          "contexts": [
+            {
+              "context_id": "CC317",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE"
+              ]
+            },
+            {
+              "context_id": "CC318",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "R2",
+                "MAE",
+                "CMAE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 2,
+        "Risk-reducing only": 0,
+        "Both": 0,
+        "No hit": 0
+      },
+      "publication_count": 4,
+      "publications": [
+        {
+          "doi": "10.1016/j.bmc.2019.07.021",
+          "citation": "Form et al. (2019)",
+          "card": "014_10.1016_j.bmc.2019.07.021.png",
+          "contexts": [
+            {
+              "context_id": "CC75",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC76",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.molstruc.2021.131159",
+          "citation": "Crișan et al. (2021)",
+          "card": "022_10.1016_j.molstruc.2021.131159.png",
+          "contexts": [
+            {
+              "context_id": "CC123",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann",
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC124",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.analchem.0c04341",
+          "citation": "Nielson et al. (2021)",
+          "card": "029_10.1021_acs.analchem.0c04341.png",
+          "contexts": [
+            {
+              "context_id": "CC166",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "NMR chemical shift"
+              ],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC167",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "NMR chemical shift"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.5562/cca2767",
+          "citation": "Luchian et al. (2015)",
+          "card": "070_10.5562_cca2767.png",
+          "contexts": [
+            {
+              "context_id": "CC399",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann",
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC400",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 0,
+        "Both": 1,
+        "No hit": 1
+      },
+      "publication_count": 3,
+      "publications": [
+        {
+          "doi": "10.1016/j.tet.2015.03.016",
+          "citation": "Matsuo et al. (2015)",
+          "card": "024_10.1016_j.tet.2015.03.016.png",
+          "contexts": [
+            {
+              "context_id": "CC149",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC150",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "GIAO",
+                "PCM"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.tetlet.2019.05.061",
+          "citation": "Wang et al. (2019)",
+          "card": "026_10.1016_j.tetlet.2019.05.061.png",
+          "contexts": [
+            {
+              "context_id": "CC156",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "NMR calculation"
+              ],
+              "risk_reducing_hits": [
+                "giao"
+              ]
+            },
+            {
+              "context_id": "CC157",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.joc.8b03028",
+          "citation": "Spaltenstein et al. (2019)",
+          "card": "047_10.1021_acs.joc.8b03028.png",
+          "contexts": [
+            {
+              "context_id": "CC255",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC256",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 1,
+        "Risk-reducing only": 0,
+        "Both": 0,
+        "No hit": 1
+      },
+      "publication_count": 3,
+      "publications": [
+        {
+          "doi": "10.1002/anie.201708266",
+          "citation": "Grimme et al. (2017)",
+          "card": "001_10.1002_anie.201708266.png",
+          "contexts": [
+            {
+              "context_id": "CC2",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC3",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.analchem.8b04567",
+          "citation": "Colby et al. (2019)",
+          "card": "030_10.1021_acs.analchem.8b04567.png",
+          "contexts": [
+            {
+              "context_id": "CC169",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC170",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1142/9781786344090_0006",
+          "citation": "Jackson and Paton (2018)",
+          "card": "063_10.1142_9781786344090_0006.png",
+          "contexts": [
+            {
+              "context_id": "CC343",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC344",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Python scripts"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 0,
+        "Both": 0,
+        "No hit": 3
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1016/j.ejmech.2020.112888",
+          "citation": "Son et al. (2021)",
+          "card": "015_10.1016_j.ejmech.2020.112888.png",
+          "contexts": [
+            {
+              "context_id": "CC85",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC86",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC87",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.0c00745",
+          "citation": "Lesot et al. (2020)",
+          "card": "031_10.1021_acs.jnatprod.0c00745.png",
+          "contexts": [
+            {
+              "context_id": "CC183",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC184",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC185",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 2,
+        "Both": 0,
+        "No hit": 1
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1002/anie.201916566",
+          "citation": "Seeman and Tantillo (2020)",
+          "card": "002_10.1002_anie.201916566.png",
+          "contexts": [
+            {
+              "context_id": "CC6",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC7",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "DFT"
+              ]
+            },
+            {
+              "context_id": "CC8",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "density functional theory",
+                "DFT"
+              ]
+            }
+          ]
+        },
+        {
+          "doi": "10.1016/j.xphs.2017.08.008",
+          "citation": "Luchian et al. (2017)",
+          "card": "027_10.1016_j.xphs.2017.08.008.png",
+          "contexts": [
+            {
+              "context_id": "CC160",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC161",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "scaling"
+              ]
+            },
+            {
+              "context_id": "CC162",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "scaling",
+                "slope",
+                "intercept"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 0,
+        "Both": 2,
+        "No hit": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1016/j.tet.2016.12.027",
+          "citation": "Tsujita et al. (2017)",
+          "card": "025_10.1016_j.tet.2016.12.027.png",
+          "contexts": [
+            {
+              "context_id": "CC151",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "DFT",
+                "GIAO",
+                "PCM"
+              ]
+            },
+            {
+              "context_id": "CC152",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "GIAO",
+                "PCM"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 1,
+        "Both": 0,
+        "No hit": 2
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.6b00574",
+          "citation": "Rangel-Grimaldo et al. (2017)",
+          "card": "036_10.1021_acs.jnatprod.6b00574.png",
+          "contexts": [
+            {
+              "context_id": "CC212",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC213",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC214",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "GIAO"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 1,
+        "Both": 1,
+        "No hit": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.5b00832",
+          "citation": "Matsuo et al. (2016)",
+          "card": "035_10.1021_acs.jnatprod.5b00832.png",
+          "contexts": [
+            {
+              "context_id": "CC210",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "GIAO",
+                "PCM"
+              ]
+            },
+            {
+              "context_id": "CC211",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "GIAO",
+                "PCM"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 1,
+        "Both": 1,
+        "No hit": 2
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1055/s-0042-111393",
+          "citation": "Del Valle et al. (2016)",
+          "card": "060_10.1055_s-0042-111393.png",
+          "contexts": [
+            {
+              "context_id": "CC331",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "MAE"
+              ]
+            },
+            {
+              "context_id": "CC332",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC333",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC334",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "MAE"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 0,
+        "Risk-reducing only": 4,
+        "Both": 0,
+        "No hit": 1
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1016/j.phytol.2019.12.008",
+          "citation": "Noviany et al. (2020)",
+          "card": "023_10.1016_j.phytol.2019.12.008.png",
+          "contexts": [
+            {
+              "context_id": "CC135",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "DFT"
+              ]
+            },
+            {
+              "context_id": "CC136",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "GIAO",
+                "DFT",
+                "basis set"
+              ]
+            },
+            {
+              "context_id": "CC137",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "MAE"
+              ]
+            },
+            {
+              "context_id": "CC138",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "scaling",
+                "slope",
+                "intercept"
+              ]
+            },
+            {
+              "context_id": "CC139",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 1,
+        "Risk-reducing only": 0,
+        "Both": 0,
+        "No hit": 5
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.9b00859",
+          "citation": "Tsui et al. (2019)",
+          "card": "041_10.1021_acs.jnatprod.9b00859.png",
+          "contexts": [
+            {
+              "context_id": "CC232",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC233",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC234",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC235",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC236",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "NMR chemical shift"
+              ],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC237",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 1,
+        "Risk-reducing only": 0,
+        "Both": 1,
+        "No hit": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.3390/md19020095",
+          "citation": "Hiranrat et al. (2021)",
+          "card": "067_10.3390_md19020095.png",
+          "contexts": [
+            {
+              "context_id": "CC365",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "DFT"
+              ]
+            },
+            {
+              "context_id": "CC366",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "python scripts"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 1,
+        "Risk-reducing only": 1,
+        "Both": 0,
+        "No hit": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.0c00910",
+          "citation": "Neuhaus and Loesgen (2021)",
+          "card": "032_10.1021_acs.jnatprod.0c00910.png",
+          "contexts": [
+            {
+              "context_id": "CC186",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "GIAO"
+              ]
+            },
+            {
+              "context_id": "CC187",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 1,
+        "Risk-reducing only": 1,
+        "Both": 0,
+        "No hit": 1
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1007/s00706-017-2056-z",
+          "citation": "Tran et al. (2018)",
+          "card": "008_10.1007_s00706-017-2056-z.png",
+          "contexts": [
+            {
+              "context_id": "CC50",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC51",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "MAE"
+              ]
+            },
+            {
+              "context_id": "CC52",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "NMR chemical shift"
+              ],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 1,
+        "Risk-reducing only": 1,
+        "Both": 2,
+        "No hit": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.3998/ark.5550190.0016.307",
+          "citation": "Tzirakis and Alberti (2015)",
+          "card": "069_10.3998_ark.5550190.0016.307.png",
+          "contexts": [
+            {
+              "context_id": "CC394",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC395",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "scaling",
+                "slope",
+                "intercept"
+              ]
+            },
+            {
+              "context_id": "CC396",
+              "class": "Both",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": [
+                "scaling",
+                "slope",
+                "intercept"
+              ]
+            },
+            {
+              "context_id": "CC397",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "intercept",
+                "slope",
+                "intercept",
+                "slope"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "context_class_counts": {
+        "Risk-elevating only": 2,
+        "Risk-reducing only": 1,
+        "Both": 0,
+        "No hit": 4
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1186/s13321-018-0305-8",
+          "citation": "Yesiltepe et al. (2018)",
+          "card": "064_10.1186_s13321-018-0305-8.png",
+          "contexts": [
+            {
+              "context_id": "CC347",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC348",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC349",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC350",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC351",
+              "class": "Risk-reducing only",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": [
+                "DFT"
+              ]
+            },
+            {
+              "context_id": "CC352",
+              "class": "Risk-elevating only",
+              "risk_elevating_hits": [
+                "Boltzmann"
+              ],
+              "risk_reducing_hits": []
+            },
+            {
+              "context_id": "CC353",
+              "class": "No hit",
+              "risk_elevating_hits": [],
+              "risk_reducing_hits": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

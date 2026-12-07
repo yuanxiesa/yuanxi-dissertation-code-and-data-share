@@ -1,0 +1,1679 @@
+{
+  "basis": "One count per keyword occurrence mapped to its base visual, plus one default inference for each context without a hit.",
+  "totals": {
+    "Scoped to other steps": 142,
+    "Scoped to an affected step": 30,
+    "Protocol-level citation": 10,
+    "Default inference": 44
+  },
+  "patterns": [
+    {
+      "counts": {
+        "Scoped to other steps": 2,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 11,
+      "publications": [
+        {
+          "doi": "10.1002/chem.201602242",
+          "citation": "Chini et al. (2016)",
+          "card": "003_10.1002_chem.201602242.png",
+          "context_counts": {
+            "CC14": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1002/mrc.4818",
+          "citation": "Alvarenga et al. (2019)",
+          "card": "006_10.1002_mrc.4818.png",
+          "context_counts": {
+            "CC31": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1002/mrc.4959",
+          "citation": "Elias et al. (2020)",
+          "card": "007_10.1002_mrc.4959.png",
+          "context_counts": {
+            "CC35": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC36": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1016/j.aca.2019.01.023",
+          "citation": "Zhu et al. (2019)",
+          "card": "012_10.1016_j.aca.2019.01.023.png",
+          "context_counts": {
+            "CC70": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.8b00713",
+          "citation": "Forster et al. (2019)",
+          "card": "038_10.1021_acs.jnatprod.8b00713.png",
+          "context_counts": {
+            "CC223": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC224": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.9b00917",
+          "citation": "Wakamatsu et al. (2020)",
+          "card": "042_10.1021_acs.jnatprod.9b00917.png",
+          "context_counts": {
+            "CC238": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.joc.5b00421",
+          "citation": "Olankitwanit et al. (2015)",
+          "card": "046_10.1021_acs.joc.5b00421.png",
+          "context_counts": {
+            "CC244": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.macromol.7b01692",
+          "citation": "Zhou et al. (2017)",
+          "card": "048_10.1021_acs.macromol.7b01692.png",
+          "context_counts": {
+            "CC263": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/jacs.6b07268",
+          "citation": "Kou et al. (2016)",
+          "card": "051_10.1021_jacs.6b07268.png",
+          "context_counts": {
+            "CC280": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/jacs.7b07706",
+          "citation": "Kou et al. (2017)",
+          "card": "052_10.1021_jacs.7b07706.png",
+          "context_counts": {
+            "CC282": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1039/c8nr06868b",
+          "citation": "Berardo et al. (2018)",
+          "card": "056_10.1039_c8nr06868b.png",
+          "context_counts": {
+            "CC311": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC312": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Negligible risk"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 3,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 10,
+      "publications": [
+        {
+          "doi": "10.1007/s13659-019-0203-4",
+          "citation": "Xu et al. (2019)",
+          "card": "009_10.1007_s13659-019-0203-4.png",
+          "context_counts": {
+            "CC64": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1007/s13659-020-00248-y",
+          "citation": "Su et al. (2020)",
+          "card": "010_10.1007_s13659-020-00248-y.png",
+          "context_counts": {
+            "CC65": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1007/s13659-022-00342-3",
+          "citation": "Zhang et al. (2022)",
+          "card": "011_10.1007_s13659-022-00342-3.png",
+          "context_counts": {
+            "CC66": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1016/j.fitote.2020.104529",
+          "citation": "Zhang et al. (2020)",
+          "card": "016_10.1016_j.fitote.2020.104529.png",
+          "context_counts": {
+            "CC90": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1016/j.molstruc.2018.11.085",
+          "citation": "Alvarenga et al. (2019)",
+          "card": "019_10.1016_j.molstruc.2018.11.085.png",
+          "context_counts": {
+            "CC118": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1016/j.molstruc.2020.128157",
+          "citation": "Carneiro et al. (2020)",
+          "card": "021_10.1016_j.molstruc.2020.128157.png",
+          "context_counts": {
+            "CC121": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1016/s1875-5364(19)30120-7",
+          "citation": "Hu et al. (2019)",
+          "card": "028_10.1016_s1875-5364_19_30120-7.png",
+          "context_counts": {
+            "CC69": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.joc.0c02214",
+          "citation": "Zu et al. (2021)",
+          "card": "044_10.1021_acs.joc.0c02214.png",
+          "context_counts": {
+            "CC241": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.orglett.9b01248",
+          "citation": "Ndukwe et al. (2019)",
+          "card": "050_10.1021_acs.orglett.9b01248.png",
+          "context_counts": {
+            "CC272": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1080/14786419.2018.1509330",
+          "citation": "Banert and Tantillo (2019)",
+          "card": "062_10.1080_14786419.2018.1509330.png",
+          "context_counts": {
+            "CC340": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Negligible risk"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 0,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 2
+      },
+      "publication_count": 5,
+      "publications": [
+        {
+          "doi": "10.1016/j.molliq.2022.120342",
+          "citation": "Zhang et al. (2022)",
+          "card": "018_10.1016_j.molliq.2022.120342.png",
+          "context_counts": {
+            "CC100": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC101": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        },
+        {
+          "doi": "10.1038/nature23265",
+          "citation": "Wu et al. (2017)",
+          "card": "054_10.1038_nature23265.png",
+          "context_counts": {
+            "CC292": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC293": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        },
+        {
+          "doi": "10.1039/9781782623946-00369",
+          "citation": "Kikuchi and Komatsu (2017)",
+          "card": "055_10.1039_9781782623946-00369.png",
+          "context_counts": {
+            "CC298": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC401": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        },
+        {
+          "doi": "10.1039/d1qo00089f",
+          "citation": "Zhou et al. (2021)",
+          "card": "059_10.1039_d1qo00089f.png",
+          "context_counts": {
+            "CC324": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC325": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        },
+        {
+          "doi": "10.1371/journal.pone.0198321",
+          "citation": "Tanney et al. (2018)",
+          "card": "065_10.1371_journal.pone.0198321.png",
+          "context_counts": {
+            "CC357": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC358": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 1,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 1
+      },
+      "publication_count": 4,
+      "publications": [
+        {
+          "doi": "10.1002/ejoc.201403457",
+          "citation": "Goossens et al. (2015)",
+          "card": "004_10.1002_ejoc.201403457.png",
+          "context_counts": {
+            "CC19": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC20": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        },
+        {
+          "doi": "10.1016/j.molstruc.2019.01.052",
+          "citation": "Kasza et al. (2019)",
+          "card": "020_10.1016_j.molstruc.2019.01.052.png",
+          "context_counts": {
+            "CC119": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC120": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1071/ch20125",
+          "citation": "Robertson et al. (2021)",
+          "card": "061_10.1071_ch20125.png",
+          "context_counts": {
+            "CC335": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC336": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.3390/plants8090301",
+          "citation": "Rob et al. (2019)",
+          "card": "068_10.3390_plants8090301.png",
+          "context_counts": {
+            "CC390": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC391": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 0,
+        "Scoped to an affected step": 1,
+        "Protocol-level citation": 0,
+        "Default inference": 1
+      },
+      "publication_count": 3,
+      "publications": [
+        {
+          "doi": "10.1002/anie.201708266",
+          "citation": "Grimme et al. (2017)",
+          "card": "001_10.1002_anie.201708266.png",
+          "context_counts": {
+            "CC2": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC3": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.analchem.8b04567",
+          "citation": "Colby et al. (2019)",
+          "card": "030_10.1021_acs.analchem.8b04567.png",
+          "context_counts": {
+            "CC169": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC170": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1142/9781786344090_0006",
+          "citation": "Jackson and Paton (2018)",
+          "card": "063_10.1142_9781786344090_0006.png",
+          "context_counts": {
+            "CC343": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC344": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "High"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 1,
+        "Scoped to an affected step": 1,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 3,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.0c00910",
+          "citation": "Neuhaus and Loesgen (2021)",
+          "card": "032_10.1021_acs.jnatprod.0c00910.png",
+          "context_counts": {
+            "CC186": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC187": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.8b00024",
+          "citation": "Mandelare et al. (2018)",
+          "card": "037_10.1021_acs.jnatprod.8b00024.png",
+          "context_counts": {
+            "CC219": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.joc.2c01415",
+          "citation": "Salib et al. (2022)",
+          "card": "045_10.1021_acs.joc.2c01415.png",
+          "context_counts": {
+            "CC243": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 0,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 3
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1016/j.ejmech.2020.112888",
+          "citation": "Son et al. (2021)",
+          "card": "015_10.1016_j.ejmech.2020.112888.png",
+          "context_counts": {
+            "CC85": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC86": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC87": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.0c00745",
+          "citation": "Lesot et al. (2020)",
+          "card": "031_10.1021_acs.jnatprod.0c00745.png",
+          "context_counts": {
+            "CC183": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC184": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC185": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 0,
+        "Scoped to an affected step": 3,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1016/j.molstruc.2021.131159",
+          "citation": "Crișan et al. (2021)",
+          "card": "022_10.1016_j.molstruc.2021.131159.png",
+          "context_counts": {
+            "CC123": {
+              "Scoped to an affected step": 2,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            },
+            "CC124": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.5562/cca2767",
+          "citation": "Luchian et al. (2015)",
+          "card": "070_10.5562_cca2767.png",
+          "context_counts": {
+            "CC399": {
+              "Scoped to an affected step": 2,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            },
+            "CC400": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "High"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 1,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 1,
+        "Default inference": 0
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1021/acs.orglett.2c02187",
+          "citation": "Chang et al. (2022)",
+          "card": "049_10.1021_acs.orglett.2c02187.png",
+          "context_counts": {
+            "CC268": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.3390/biomedicines10040839",
+          "citation": "Kang et al. (2022)",
+          "card": "066_10.3390_biomedicines10040839.png",
+          "context_counts": {
+            "CC367": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 1,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 1,
+        "Default inference": 1
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1007/s00706-017-2056-z",
+          "citation": "Tran et al. (2018)",
+          "card": "008_10.1007_s00706-017-2056-z.png",
+          "context_counts": {
+            "CC50": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC51": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC52": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1016/j.tetlet.2019.05.061",
+          "citation": "Wang et al. (2019)",
+          "card": "026_10.1016_j.tetlet.2019.05.061.png",
+          "context_counts": {
+            "CC156": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC157": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 2,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 1,
+        "Default inference": 0
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1016/j.bioorg.2020.104397",
+          "citation": "Yu et al. (2020)",
+          "card": "013_10.1016_j.bioorg.2020.104397.png",
+          "context_counts": {
+            "CC72": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1016/j.heliyon.2019.e02518",
+          "citation": "Rouhani (2019)",
+          "card": "017_10.1016_j.heliyon.2019.e02518.png",
+          "context_counts": {
+            "CC92": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 2,
+        "Scoped to an affected step": 1,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.8b00838",
+          "citation": "Era et al. (2019)",
+          "card": "039_10.1021_acs.jnatprod.8b00838.png",
+          "context_counts": {
+            "CC225": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/jo501813d",
+          "citation": "Hilton et al. (2014)",
+          "card": "053_10.1021_jo501813d.png",
+          "context_counts": {
+            "CC288": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 2,
+        "Scoped to an affected step": 1,
+        "Protocol-level citation": 0,
+        "Default inference": 1
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1016/j.tet.2015.03.016",
+          "citation": "Matsuo et al. (2015)",
+          "card": "024_10.1016_j.tet.2015.03.016.png",
+          "context_counts": {
+            "CC149": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC150": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.joc.8b03028",
+          "citation": "Spaltenstein et al. (2019)",
+          "card": "047_10.1021_acs.joc.8b03028.png",
+          "context_counts": {
+            "CC255": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC256": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 4,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1002/ejoc.201901363",
+          "citation": "Tzirakis et al. (2019)",
+          "card": "005_10.1002_ejoc.201901363.png",
+          "context_counts": {
+            "CC22": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 4,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1039/c8qo01007b",
+          "citation": "Yang et al. (2019)",
+          "card": "057_10.1039_c8qo01007b.png",
+          "context_counts": {
+            "CC315": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 4,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Negligible risk"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 5,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 2,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.5b00439",
+          "citation": "Era et al. (2015)",
+          "card": "034_10.1021_acs.jnatprod.5b00439.png",
+          "context_counts": {
+            "CC207": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            },
+            "CC208": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        },
+        {
+          "doi": "10.1021/acs.jnatprod.9b01108",
+          "citation": "Rangel-Grimaldo et al. (2020)",
+          "card": "043_10.1021_acs.jnatprod.9b01108.png",
+          "context_counts": {
+            "CC239": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 5,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Negligible risk"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 0,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 1,
+        "Default inference": 5
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.9b00859",
+          "citation": "Tsui et al. (2019)",
+          "card": "041_10.1021_acs.jnatprod.9b00859.png",
+          "context_counts": {
+            "CC232": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC233": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC234": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC235": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC236": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            },
+            "CC237": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 0,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 2,
+        "Default inference": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.analchem.0c04341",
+          "citation": "Nielson et al. (2021)",
+          "card": "029_10.1021_acs.analchem.0c04341.png",
+          "context_counts": {
+            "CC166": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            },
+            "CC167": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 0,
+        "Scoped to an affected step": 2,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1016/j.bmc.2019.07.021",
+          "citation": "Form et al. (2019)",
+          "card": "014_10.1016_j.bmc.2019.07.021.png",
+          "context_counts": {
+            "CC75": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            },
+            "CC76": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "High"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 1,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 2
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.6b00574",
+          "citation": "Rangel-Grimaldo et al. (2017)",
+          "card": "036_10.1021_acs.jnatprod.6b00574.png",
+          "context_counts": {
+            "CC212": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC213": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC214": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 1,
+        "Scoped to an affected step": 2,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.3390/md19020095",
+          "citation": "Hiranrat et al. (2021)",
+          "card": "067_10.3390_md19020095.png",
+          "context_counts": {
+            "CC365": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC366": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 1,
+        "Scoped to an affected step": 2,
+        "Protocol-level citation": 0,
+        "Default inference": 4
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1186/s13321-018-0305-8",
+          "citation": "Yesiltepe et al. (2018)",
+          "card": "064_10.1186_s13321-018-0305-8.png",
+          "context_counts": {
+            "CC347": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC348": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC349": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC350": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            },
+            "CC351": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC352": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            },
+            "CC353": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 2,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 1
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.1c00738",
+          "citation": "Munsimbwe et al. (2022)",
+          "card": "033_10.1021_acs.jnatprod.1c00738.png",
+          "context_counts": {
+            "CC196": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            },
+            "CC197": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 2,
+        "Scoped to an affected step": 1,
+        "Protocol-level citation": 0,
+        "Default inference": 2
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1055/s-0042-111393",
+          "citation": "Del Valle et al. (2016)",
+          "card": "060_10.1055_s-0042-111393.png",
+          "context_counts": {
+            "CC331": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC332": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC333": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC334": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 2,
+        "Scoped to an affected step": 1,
+        "Protocol-level citation": 1,
+        "Default inference": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.9b00416",
+          "citation": "Neuhaus et al. (2019)",
+          "card": "040_10.1021_acs.jnatprod.9b00416.png",
+          "context_counts": {
+            "CC229": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 1,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 3,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 1
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1002/anie.201916566",
+          "citation": "Seeman and Tantillo (2020)",
+          "card": "002_10.1002_anie.201916566.png",
+          "context_counts": {
+            "CC6": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC7": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC8": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 4,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 1
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1016/j.xphs.2017.08.008",
+          "citation": "Luchian et al. (2017)",
+          "card": "027_10.1016_j.xphs.2017.08.008.png",
+          "context_counts": {
+            "CC160": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            },
+            "CC161": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC162": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 4,
+        "Scoped to an affected step": 1,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1021/acs.jnatprod.5b00832",
+          "citation": "Matsuo et al. (2016)",
+          "card": "035_10.1021_acs.jnatprod.5b00832.png",
+          "context_counts": {
+            "CC210": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            },
+            "CC211": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 5,
+        "Scoped to an affected step": 2,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1016/j.tet.2016.12.027",
+          "citation": "Tsujita et al. (2017)",
+          "card": "025_10.1016_j.tet.2016.12.027.png",
+          "context_counts": {
+            "CC151": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            },
+            "CC152": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 2,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 6,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1039/c9qo00281b",
+          "citation": "Xu et al. (2019)",
+          "card": "058_10.1039_c9qo00281b.png",
+          "context_counts": {
+            "CC317": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            },
+            "CC318": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Negligible risk"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 8,
+        "Scoped to an affected step": 0,
+        "Protocol-level citation": 0,
+        "Default inference": 1
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.1016/j.phytol.2019.12.008",
+          "citation": "Noviany et al. (2020)",
+          "card": "023_10.1016_j.phytol.2019.12.008.png",
+          "context_counts": {
+            "CC135": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC136": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            },
+            "CC137": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 1,
+              "Default inference": 0
+            },
+            "CC138": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            },
+            "CC139": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 1
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    },
+    {
+      "counts": {
+        "Scoped to other steps": 10,
+        "Scoped to an affected step": 3,
+        "Protocol-level citation": 0,
+        "Default inference": 0
+      },
+      "publication_count": 1,
+      "publications": [
+        {
+          "doi": "10.3998/ark.5550190.0016.307",
+          "citation": "Tzirakis and Alberti (2015)",
+          "card": "069_10.3998_ark.5550190.0016.307.png",
+          "context_counts": {
+            "CC394": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 0,
+              "Default inference": 0
+            },
+            "CC395": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            },
+            "CC396": {
+              "Scoped to an affected step": 1,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 3,
+              "Default inference": 0
+            },
+            "CC397": {
+              "Scoped to an affected step": 0,
+              "Protocol-level citation": 0,
+              "Scoped to other steps": 4,
+              "Default inference": 0
+            }
+          }
+        }
+      ],
+      "provisional_risk_estimate": "Medium"
+    }
+  ],
+  "provisional_risk_estimates": {
+    "target": "Unreliability propagation through the affected step or script",
+    "basis": "Keyword patterns before citation-scope review",
+    "rationales": {
+      "High": "At least one affected-step cue and no other-step cue. A no-hit context adds no competing keyword evidence.",
+      "Negligible risk": "All contexts have other-step cues only. The estimate depends on the cited scope excluding the affected step.",
+      "Medium": "Affected-step and other-step cues coexist, protocol-level cues leave affected-step use unresolved, or no-hit contexts leave scope unresolved without an affected-step cue."
+    },
+    "publication_counts": {
+      "Negligible risk": 26,
+      "Medium": 38,
+      "High": 6
+    }
+  }
+}

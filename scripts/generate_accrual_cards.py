@@ -16,46 +16,20 @@ from generate_keyword_assessment_cards import (
 )
 from generate_non_accrual_cards import DEFAULT_INFERENCE
 
-PYTHON_SCRIPT = keyword_pattern("Python script", plural_phrases=("Python script",))
-SCRIPT_D = keyword_pattern("Script D")
-FIGURES = ROOT / "output/defeasible-reasoning-v3"
-
-SCOPE_NOTES = {
-    "CC219": "The sentence describes use of a Python script to check for duplicate "
-             "conformers and imaginary frequencies. Check whether reference 83 covers those checks.",
-    "CC255": "The sentence reports adoption of Hoye’s protocol for structure assignment.",
-    "CC256": "The authors report adapting Hoye’s protocol for the averaging. "
-             "DFT describes how the shielding tensors and chemical shifts were computed.",
-    "CC331": "The sentence groups references 21 and 22 after the MAE comparison. "
-             "Check whether reference 21 also covers the averaging.",
-    "CC332": "Reference 21 appears in a group of references for DNA and phylogenetic methods. "
-             "Check which source supports each method.",
-    "CC333": "Reference 21 appears in a group of references for prior uses of the RPB2 gene. "
-             "Check its role in the comparison.",
-    "CC334": "Reference 21 follows the determination of the MAE.",
-    "CC365": "Reference 25 follows the Boltzmann averaging of shielding values. DFT describes "
-             "those values. Reference 16 follows the description of scaling.",
-    "CC366": "The script phrase establishes the mention premise. The authors cite reference 25 "
-             "for modified scripts used to validate optimized geometries, which supplies "
-             "the separate other-step premise.",
-    "CC394": "Reference 51 follows a sentence describing scaling, referencing, and averaging. "
-             "Check whether its scope includes the averaging.",
-    "CC395": "Reference 51 follows the scaling factors. Boltzmann averaging appears later "
-             "as a subsequent operation.",
-    "CC396": "Reference 51 follows the scaling factors. Boltzmann averaging appears later "
-             "as a subsequent operation.",
-    "CC397": "The sentence attributes the intercept and slope to Willoughby et al., reference 51.",
-}
+SCRIPT = keyword_pattern("Python script; Script D", plural_phrases=("Python script",))
+FIGURES = ROOT / "output/defeasible-reasoning-v4"
 
 SCHEMAS = (
-    (BOLTZMANN, "Averaging-step citation", "boltzmann.png",
-     "Check whether the cited protocol is the source for the averaging."),
+    (BOLTZMANN, "Boltzmann-weighted averaging", "boltzmann.png",
+     "Possible strengthener for use of the affected step. Check whether the WJH citation covers the averaging."),
     (PROTOCOL, "Protocol-level citation", "protocol-level-citation.png",
-     "Check whether the citation supports adoption of the protocol as a whole."),
-    (PYTHON_SCRIPT, "Python-script mention", "python-script.png",
-     "The phrase establishes the mention premise. Check the stated task and implementation."),
-    (REDUCING, "Other-step citation", "scoped-to-other-steps.png",
-     "Check whether the cited protocol is scoped to the other step indicated by the cue."),
+     "Possible strengthener for protocol use. Check whether the WJH citation covers the overall method."),
+    (SCRIPT, "Python script: citation scoped to an affected step", "boltzmann.png",
+     "Possible strengthener for use of the affected script. In this diagram, w denotes the script. "
+     "Check whether the authors used the WJH script for averaging."),
+    (REDUCING, "Citation scoped to other steps", "scoped-to-other-steps.png",
+     "Possible defeater of the inference from this citation to use of the affected component. "
+     "Check whether the WJH citation is scoped to another operation and excludes the affected component."),
 )
 
 
@@ -82,34 +56,31 @@ def accrual_cases(context_path, results_path):
 
 
 def context_tex(number, context_id, sentence):
-    _, block = assess_context(sentence, number, tex=True)
+    kinds, block = assess_context(sentence, number, tex=True)
+    category = {
+        frozenset(): "No hit",
+        frozenset({"elevating"}): "Risk-elevating only",
+        frozenset({"reducing"}): "Risk-reducing only",
+        frozenset({"elevating", "reducing"}): "Both risk-elevating and risk-reducing",
+    }[frozenset(kinds)]
     highlighted = block.split("\n", 1)[1]
-    notes = []
     panels = []
     for pattern, heading, filename, note in SCHEMAS:
-        if pattern.search(sentence) or (context_id == "CC366" and pattern is REDUCING):
-            figure = FIGURES / filename
+        if pattern.search(sentence):
             panels.append(
-                rf"\textbf{{{heading}}}\par "
-                rf"\includegraphics[width=\linewidth]{{\detokenize{{{figure}}}}}\par"
+                rf"\textbf{{{heading}}}\par " + escape_context_tex(note) + r"\par "
             )
-            notes.append(note)
-    if SCRIPT_D.search(sentence):
-        notes.append("Script D is named. Check whether the authors report using it for averaging.")
-        panels.append(
-            r"\textbf{Script D use}\par"
-            r"\begin{center}$\mathrm{Use}(y,z)\overset{r_{2b}(y,z)}{\Rightarrow}"
-            r"\mathrm{UP}(z,y)$\end{center}"
-        )
+            figure = FIGURES / filename
+            panels.append(rf"\includegraphics[width=\linewidth]{{\detokenize{{{figure}}}}}\par")
     if not panels:
-        notes.append("No keyword cue. Check what the citation attributes to the protocol.")
-        panels.append(DEFAULT_INFERENCE)
+        panels.extend((
+            r"No strengthener or defeater cue detected by the keyword dictionaries.\par",
+            DEFAULT_INFERENCE,
+        ))
 
-    scope = SCOPE_NOTES.get(context_id, " ".join(notes))
     return (
         rf"\textbf{{Context {number} ({escape_context_tex(context_id)})}}\par "
-        + highlighted + r"\textbf{Scope.} " + escape_context_tex(scope) + r"\par\medskip"
-        + "\n".join(panels)
+        + rf"{{\small {category}}}\par " + highlighted + "\n" + "\n".join(panels)
     )
 
 

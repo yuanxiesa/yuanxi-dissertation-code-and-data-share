@@ -3,6 +3,7 @@
 import argparse
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import tempfile
 
@@ -78,6 +79,48 @@ def render_composites(output_dir, *, double_arrows=False, source_unreliability=F
             print(output.with_suffix(".png"))
 
 
+V5_SOURCES = {
+    # output name: TikZ source (occurrence-indexed citation scope)
+    "boltzmann": "chapter-7-averaging-citation-scope-v5",
+    "protocol-level-citation": "chapter-7-protocol-level-v5",
+    "scoped-to-other-steps": "chapter-7-scoped-to-other-steps-v5",
+    "rules-of-accrual": "chapter-7-rules-of-accrual-v5",
+}
+V5_UNCHANGED = (
+    "awareness", "background-citation", "citation-to-propagation",
+    "citation-use-propagation", "introduction-only", "review",
+)
+
+
+def render_v5():
+    """Render v5: CitationScopedTo(y,c,w) and CitationScopedToOther(y,c,w).
+
+    Figures whose notation does not change are copied from v4.
+    """
+    output_dir = OUTPUT.with_name("defeasible-reasoning-v5")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="reasoning-diagrams-v5-") as directory:
+        work = Path(directory)
+        for name, stem in V5_SOURCES.items():
+            result = subprocess.run(
+                ["pdflatex", "-interaction=nonstopmode", "-halt-on-error",
+                 str(SOURCES / f"{stem}.tex")],
+                cwd=work, capture_output=True, text=True,
+            )
+            if result.returncode:
+                raise RuntimeError(f"Could not render {stem}:\n{result.stdout[-4000:]}")
+            subprocess.run(
+                ["pdftoppm", "-png", "-singlefile", "-r", "220",
+                 str(work / f"{stem}.pdf"), str(output_dir / name)],
+                check=True,
+            )
+            print(output_dir / f"{name}.png")
+    v4_dir = OUTPUT.with_name("defeasible-reasoning-v4")
+    for name in V5_UNCHANGED:
+        shutil.copy2(v4_dir / f"{name}.png", output_dir / f"{name}.png")
+        print(output_dir / f"{name}.png", "(copied from v4)")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--alt", action="store_true", help="Render alternate diagrams without rule summaries")
@@ -85,7 +128,11 @@ def main():
     versions = parser.add_mutually_exclusive_group()
     versions.add_argument("--v3", action="store_true", help="Render alternate diagrams with double inference arrows")
     versions.add_argument("--v4", action="store_true", help="Render diagrams with explicit source unreliability")
+    versions.add_argument("--v5", action="store_true", help="Render diagrams with occurrence-indexed citation scope")
     args = parser.parse_args()
+    if args.v5:
+        render_v5()
+        return
     double_arrows = args.v3 or args.v4
     alternate = args.alt or double_arrows
     version = 4 if args.v4 else 3 if args.v3 else 2 if alternate or args.composites else 1
@@ -103,7 +150,10 @@ def main():
             diagrams += ("chapter-7-python-script",)
         for name in diagrams:
             source = SOURCES / f"{name}.tex"
-            if args.v4 and name in ("awareness", "review", "introduction-only", "chapter-7-scoped-to-other-steps"):
+            if args.v4 and name in (
+                "awareness", "review", "introduction-only",
+                "chapter-7-scoped-to-other-steps", "chapter-7-background-citation",
+            ):
                 source = SOURCES / f"{name}-v4.tex"
             elif args.v4 and name == "chapter-7-boltzmann":
                 source = SOURCES / "chapter-7-averaging-citation-scope.tex"
@@ -125,7 +175,7 @@ def main():
                 if double_arrows:
                     contents = double_inferences(contents)
                 source.write_text(contents, encoding="utf-8")
-            if args.v4 and name not in ("review", "introduction-only"):
+            if args.v4 and name not in ("review", "introduction-only", "chapter-7-background-citation"):
                 contents = show_source_unreliability(source.read_text(encoding="utf-8"))
                 source = work / source.name
                 source.write_text(contents, encoding="utf-8")

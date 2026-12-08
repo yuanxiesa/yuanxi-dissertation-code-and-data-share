@@ -80,38 +80,56 @@ def render_composites(output_dir, *, double_arrows=False, source_unreliability=F
 
 
 V5_SOURCES = {
-    # output name: TikZ source (occurrence-indexed citation scope)
+    # output name: TikZ source (occurrence-indexed: Cite(y,x,c), r_1/r_2/r_5 per occurrence)
     "boltzmann": "chapter-7-averaging-citation-scope-v5",
     "protocol-level-citation": "chapter-7-protocol-level-v5",
     "scoped-to-other-steps": "chapter-7-scoped-to-other-steps-v5",
     "rules-of-accrual": "chapter-7-rules-of-accrual-v5",
+    "background-citation": "chapter-7-background-citation-v5",
+    "awareness": "awareness-v5",
+    "citation-to-propagation": "citation-to-propagation-v5",
+    "citation-use-propagation": "citation-use-propagation-v5",
+    "introduction-only": "introduction-only-v5",
+    "review": "review-v5",
 }
-V5_UNCHANGED = (
-    "awareness", "background-citation", "citation-to-propagation",
-    "citation-use-propagation", "introduction-only", "review",
-)
+V5_RESOLUTION = {"citation-use-propagation": "300", "introduction-only": "200", "review": "200"}
+V5_RENUMBERED = {}
+V5_UNCHANGED = ()
+
+
+def renumber_rules(contents):
+    """Rename r_{2a} to r_2 and r_{2b} to r_3, freeing r_4 for scope => Use."""
+    return contents.replace("r_{2a}", "r_2").replace("r_{2b}", "r_3")
 
 
 def render_v5():
-    """Render v5: CitationScopedTo(y,c,w) and CitationScopedToOther(y,c,w).
+    """Render v5: CitationScopedTo(y,x,c,w) and CitationScopedToOther(y,x,c,w).
 
-    Figures whose notation does not change are copied from v4.
+    Rules: r_2 (formerly r_{2a}), r_3 (formerly r_{2b}), r_4 scope => Use.
+    v4 figures that show r_{2a}/r_{2b} are re-rendered with the new names;
+    figures whose notation does not change are copied from v4.
     """
     output_dir = OUTPUT.with_name("defeasible-reasoning-v5")
     output_dir.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="reasoning-diagrams-v5-") as directory:
         work = Path(directory)
-        for name, stem in V5_SOURCES.items():
+        jobs = [(name, SOURCES / f"{stem}.tex", V5_RESOLUTION.get(name, "220"))
+                for name, stem in V5_SOURCES.items()]
+        for name, (stem, resolution) in V5_RENUMBERED.items():
+            source = work / f"{stem}.tex"
+            source.write_text(renumber_rules((SOURCES / f"{stem}.tex").read_text(encoding="utf-8")),
+                              encoding="utf-8")
+            jobs.append((name, source, resolution))
+        for name, source, resolution in jobs:
             result = subprocess.run(
-                ["pdflatex", "-interaction=nonstopmode", "-halt-on-error",
-                 str(SOURCES / f"{stem}.tex")],
+                ["pdflatex", "-interaction=nonstopmode", "-halt-on-error", str(source)],
                 cwd=work, capture_output=True, text=True,
             )
             if result.returncode:
-                raise RuntimeError(f"Could not render {stem}:\n{result.stdout[-4000:]}")
+                raise RuntimeError(f"Could not render {source.stem}:\n{result.stdout[-4000:]}")
             subprocess.run(
-                ["pdftoppm", "-png", "-singlefile", "-r", "220",
-                 str(work / f"{stem}.pdf"), str(output_dir / name)],
+                ["pdftoppm", "-png", "-singlefile", "-r", resolution,
+                 str(work / f"{source.stem}.pdf"), str(output_dir / name)],
                 check=True,
             )
             print(output_dir / f"{name}.png")

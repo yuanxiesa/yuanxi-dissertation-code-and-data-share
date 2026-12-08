@@ -1,15 +1,16 @@
 \documentclass[border=14pt]{standalone}
 \usepackage{amsmath,newtxtext,newtxmath,tikz}
-\usetikzlibrary{arrows.meta}
+\usetikzlibrary{arrows.meta,calc}
 \definecolor{supportgreen}{HTML}{17634F}
 \definecolor{attackred}{HTML}{B71919}
 \definecolor{outgrey}{HTML}{9A9A9A}
 
-% Rules of accrual (v5).
-%   r_5(y,c,w):  CitationScopedToOther(y,c,w) => not CitationScopedTo(y,c,w)
-%   r_6(y,w):    AND_{c in C(y)} not CitationScopedTo(y,c,w) => not Use(y,w)
-%   r_2b(y,w):   Use(y,w) AND U(w) => UP(w,y)
-% Columns: one per citation occurrence c of publication y.
+% Rules of accrual (v5, undercut version, 2026-12-08).
+%   r_4(y,x,c,w):  CitationScopedTo(y,x,c,w) => Use(y,w)
+%   r_5(y,x,c,w):  Cite(y,x,c) AND IsPartOf(w,x) => Use(y,w)
+%   u_4(y,x,c,w):  CitationScopedToOther(y,x,c,w) => not r_5(y,x,c,w)
+%   r_3(y,w):      Use(y,w) AND U(w) => UP(w,y)
+% No rule priorities: u_4 undercuts r_5 only, and nothing attacks r_4.
 
 \tikzset{
   claim/.style={draw=black,line width=1.2pt,rounded corners=9pt,fill=white,
@@ -17,7 +18,6 @@
   support/.style={claim,draw=supportgreen,fill=supportgreen!8},
   attack/.style={claim,draw=attackred,fill=attackred!8},
   justified/.style={line width=2.2pt},
-  unresolved/.style={dash pattern=on 1.5pt off 2.5pt,line width=1.4pt},
   defeated/.style={draw=outgrey,text=outgrey,fill=white,
     dash pattern=on 5pt off 3pt},
   inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
@@ -27,102 +27,91 @@
   conj/.style={draw,circle,line width=1pt,fill=white,inner sep=3.5pt},
   occ/.style={font=\LARGE,text=black,inner sep=4pt,anchor=south west},
   tier/.style={font=\LARGE\bfseries,anchor=west},
+  gloss/.style={font=\large,anchor=west,align=left},
+  absent/.style={font=\large\itshape,text=outgrey,align=center},
 }
 
-% Shared right-hand part of every row:
-% AND over occurrences --r_6--> not Use(y,w) --undermines--> Use(y,w) -- AND U(w) --r_2b--> UP(w,y)
-% #1 style of the r_6 argument, #2 style of Use(y,w), #3 style of UP(w,y)
-\newcommand{\spine}[3]{%
-  \node[conj,#1] (all) at (-8.45,-0.6) {$\bigwedge$};
-  \node[attack,#1] (nonuse) at (-8.45,-2.8) {$\neg\mathrm{Use}(y,w)$};
+% Shared row: Cite AND IsPartOf --r_5--> Use(y,w) -- AND U(w) --r_3--> UP(w,y)
+% #1 style of the r_5 arrow, #2 style of Use(y,w), #3 style of UP(w,y), #4 occurrence
+\newcommand{\spine}[4]{%
+  \node[claim] (cite) at (-13.6,-1.65) {$\mathrm{Cite}(y,x,#4)$};
+  \node[claim] (part) at (-13.6,-3.95) {$\mathrm{IsPartOf}(w,x)$};
+  \node[conj] (prem) at (-10.3,-2.8) {$\land$};
   \node[claim,#2] (use) at (3.0,-2.8) {$\mathrm{Use}(y,w)$};
-  \node[claim] (uw) at (7.6,-0.2) {$\mathrm{U}(w)$};
-  \node[conj] (and) at (7.6,-2.8) {$\land$};
-  \node[claim,#3] (up) at (11.8,-2.8) {$\mathrm{UP}(w,y)$};
-  \draw[inference,#1] (all.south) -- node[right=5pt] {$r_6(y,w)$} (nonuse.north);
+  \node[claim] (uw) at (9.0,-0.2) {$\mathrm{U}(w)$};
+  \node[conj] (and) at (9.0,-2.8) {$\land$};
+  \node[claim,#3] (up) at (13.2,-2.8) {$\mathrm{UP}(w,y)$};
+  \draw[line width=1pt] (cite.east) -| (prem.north);
+  \draw[line width=1pt] (part.east) -| (prem.south);
+  \draw[inference,#1] (prem.east) --
+    node[below=5pt] {$r_5(y,x,#4,w)$} (use.west);
   \draw[line width=1pt] (use.east) -- (and.west);
   \draw[line width=1pt] (uw.south) -- (and.north);
+  \coordinate (cut) at ($(prem.east)!.42!(use.west)+(0,0.25)$);
 }
 
 \begin{document}
 \begin{tikzpicture}[font=\Large]
 
 % ============================================================ HIGH
-\node[tier] at (-16.3,5.9) {High};
-\spine{unresolved}{justified}{justified,draw=attackred}
-\draw[inference] (and.east) -- node[below=5pt] {$r_{2b}(y,w)$} (up.west);
-\draw[attackline,unresolved,black!55] (nonuse.east) -- ([xshift=-3pt]use.west);
+\node[tier] (tier) at (-15.6,3.3) {High};
+\node[gloss] at ([xshift=12pt]tier.east) {at least one occurrence scoped to $w$;
+  other occurrences do not change the outcome};
+\spine{defeated}{justified}{justified,draw=attackred}{c_2}
+\draw[inference] (and.east) -- node[below=5pt] {$r_3(y,w)$} (up.west);
 
-% c_2: scoped to another step
-\node[attack] (ev2) at (-12.9,3.6) {$\mathrm{CitationScopedToOther}(y,c_2,w)$};
+% c_2: scoped to other components, undercuts r_5
+\node[attack] (ev2) at ($(cut)+(0,3.3)$) {$\mathrm{CitationScopedToOther}(y,x,c_2,w)$};
 \node[occ] at (ev2.north west) {$c_2$};
-\node[attack] (ex2) at (-12.9,1.2) {$\neg\mathrm{CitationScopedTo}(y,c_2,w)$};
-\draw[inference] (ev2.south) -- node[right=5pt] {$r_5$} (ex2.north);
-% c_1: scoped to the affected step
-\node[support] (ev1) at (-4.0,3.6) {$\mathrm{CitationScopedTo}(y,c_1,w)$};
+\draw[attackline,attackred] (ev2.south) --
+  node[right=5pt,rel,text=attackred] {undercuts ($u_4$)} (cut);
+% c_1: scoped to the affected component, supports Use through r_4
+\node[support,justified] (ev1) at (3.0,0.5) {$\mathrm{CitationScopedTo}(y,x,c_1,w)$};
 \node[occ] at (ev1.north west) {$c_1$};
-\node[attack,unresolved] (ex1) at (-4.0,1.2) {$\neg\mathrm{CitationScopedTo}(y,c_1,w)$};
-\draw[inference,supportgreen] (ev1.east) -| node[rel,pos=.25,above=3pt] {supports} (use.north);
-\draw[line width=1pt] (ex2.south) |- (all.west);
-\draw[line width=1pt,unresolved] (ex1.south) |- (all.east);
+\draw[inference,supportgreen] (ev1.south) --
+  node[right=5pt,text=supportgreen] {$r_4(y,x,c_1,w)$} (use.north);
 
-\draw[black!25,line width=.8pt] (-16.3,-4.1) -- (13.8,-4.1);
+\draw[black!25,line width=.8pt] (-15.6,-5.0) -- (15.0,-5.0);
 
 % ============================================================ MEDIUM
-\begin{scope}[yshift=-10.8cm]
-\node[tier] at (-16.3,5.9) {Medium};
-\spine{unresolved}{unresolved}{unresolved}
-\draw[inference,unresolved] (and.east) -- node[below=5pt] {$r_{2b}(y,w)$} (up.west);
-\draw[attackline,unresolved,black!55] (nonuse.east) -- ([xshift=-3pt]use.west);
-
-\node[attack] (ev2) at (-12.9,3.6) {$\mathrm{CitationScopedToOther}(y,c_2,w)$};
-\node[occ] at (ev2.north west) {$c_2$};
-\node[attack] (ex2) at (-12.9,1.2) {$\neg\mathrm{CitationScopedTo}(y,c_2,w)$};
-\draw[inference] (ev2.south) -- node[right=5pt] {$r_5$} (ex2.north);
-\node[claim] (ev1) at (-4.0,3.6)
-  {$\mathrm{Cite}(y,x)$ with no hit\\[1pt]\large or $\mathrm{CitationScopedTo}(y,c_1,x)$};
-\node[occ] at (ev1.north west) {$c_1$};
-\node[attack,unresolved] (ex1) at (-4.0,1.2) {$\neg\mathrm{CitationScopedTo}(y,c_1,w)$};
-\draw[line width=1pt] (ex2.south) |- (all.west);
-\draw[line width=1pt,unresolved] (ex1.south) |- (all.east);
+\begin{scope}[yshift=-8.7cm]
+\node[tier] (tier) at (-15.6,3.3) {Medium};
+\node[gloss] at ([xshift=12pt]tier.east) {no occurrence scoped to $w$; at least one occurrence not scoped to other
+  components keeps its $r_5$ instance};
+\spine{}{justified}{justified,draw=attackred}{c}
+\draw[inference] (and.east) -- node[below=5pt] {$r_3(y,w)$} (up.west);
+\node[absent] at ($(cut)+(0,2.6)$) {$c$ not scoped\\to other components};
+\node[absent] at (3.0,0.9) {no occurrence scoped to $w$};
+\node[font=\large,align=center] at (3.0,-0.35)
+  {e.g.\ $c$ has no keyword hit,\\or $\mathrm{CitationScopedTo}(y,x,c,x)$};
 \end{scope}
 
-\draw[black!25,line width=.8pt] (-16.3,-14.9) -- (13.8,-14.9);
+\draw[black!25,line width=.8pt] (-15.6,-13.7) -- (15.0,-13.7);
 
 % ============================================================ NEGLIGIBLE
-\begin{scope}[yshift=-21.6cm]
-\node[tier] at (-16.3,5.9) {Negligible};
-\spine{}{defeated}{defeated}
+\begin{scope}[yshift=-17.4cm]
+\node[tier] (tier) at (-15.6,3.3) {Negligible};
+\node[gloss] at ([xshift=12pt]tier.east) {every occurrence scoped to other components, so every $r_5$ instance
+  is undercut};
+\spine{defeated}{defeated}{defeated}{c}
 \draw[inference,outgrey] (and.east) --
-  node[below=5pt,text=outgrey] {$r_{2b}(y,w)$} (up.west);
-\draw[attackline,attackred] (nonuse.east) --
-  node[rel,above=3pt,text=attackred] {undermines} ([xshift=-3pt]use.west);
-
-\node[attack] (ev2) at (-12.9,3.6) {$\mathrm{CitationScopedToOther}(y,c_n,w)$};
-\node[occ] at (ev2.north west) {$c_n$};
-\node[attack] (ex2) at (-12.9,1.2) {$\neg\mathrm{CitationScopedTo}(y,c_n,w)$};
-\draw[inference] (ev2.south) -- node[right=5pt] {$r_5$} (ex2.north);
-\node[attack] (ev1) at (-4.0,3.6) {$\mathrm{CitationScopedToOther}(y,c_1,w)$};
-\node[occ] at (ev1.north west) {$c_1$};
-\node[attack] (ex1) at (-4.0,1.2) {$\neg\mathrm{CitationScopedTo}(y,c_1,w)$};
-\draw[inference] (ev1.south) -- node[right=5pt] {$r_5$} (ex1.north);
-\node[font=\LARGE] at (-8.45,2.4) {$\cdots$};
-\draw[line width=1pt] (ex2.south) |- (all.west);
-\draw[line width=1pt] (ex1.south) |- (all.east);
+  node[below=5pt,text=outgrey] {$r_3(y,w)$} (up.west);
+\node[attack] (ev) at ($(cut)+(0,3.3)$) {$\mathrm{CitationScopedToOther}(y,x,c,w)$};
+\draw[attackline,attackred] (ev.south) --
+  node[right=5pt,rel,text=attackred] {undercuts ($u_4$)} (cut);
+\node[absent] at (3.0,0.9) {no occurrence scoped to $w$};
 \end{scope}
 
 % ============================================================ LEGEND
-\begin{scope}[yshift=-27.0cm,font=\large]
-\node[claim,justified,minimum width=1.6cm,minimum height=.8cm] (l1) at (-15.0,0) {};
+\begin{scope}[yshift=-23.0cm,font=\large]
+\node[claim,justified,minimum width=1.6cm,minimum height=.8cm] (l1) at (-14.4,0) {};
 \node[anchor=west] at (l1.east) {justified};
-\node[claim,unresolved,minimum width=1.6cm,minimum height=.8cm] (l2) at (-9.6,0) {};
-\node[anchor=west] at (l2.east) {open: no argument yet};
-\node[claim,defeated,minimum width=1.6cm,minimum height=.8cm] (l3) at (-1.8,0) {};
-\node[anchor=west,text=outgrey] at (l3.east) {defeated};
-\draw[inference] (3.8,0) -- (5.2,0);
-\node[anchor=west] at (5.3,0) {defeasible};
-\draw[attackline,black] (8.6,0) -- (10.0,0);
-\node[anchor=west] at (10.1,0) {attack};
+\node[claim,defeated,minimum width=1.6cm,minimum height=.8cm] (l3) at (-8.6,0) {};
+\node[anchor=west,text=outgrey] at (l3.east) {defeated or unsupported};
+\draw[inference] (-0.6,0) -- (0.8,0);
+\node[anchor=west] at (0.9,0) {defeasible inference};
+\draw[attackline,black] (6.6,0) -- (8.0,0);
+\node[anchor=west] at (8.1,0) {undercut};
 \end{scope}
 
 \end{tikzpicture}

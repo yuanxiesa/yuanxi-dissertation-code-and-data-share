@@ -1,0 +1,13 @@
+figure,categories,publications,tier,tier_v1
+01-other.png,other components,26,Negligible,Negligible
+02-other+no-hit.png,other components + no keyword hit,9,Medium,Medium
+03-affected+other.png,affected step + other components,9,High,Medium
+04-no-hit.png,no keyword hit,7,Medium,Medium
+05-other+protocol.png,other components + protocol level,4,Medium,Medium
+06-affected+other+no-hit.png,affected step + other components + no keyword hit,4,High,Medium
+07-affected.png,affected step,3,High,High
+08-affected+no-hit.png,affected step + no keyword hit,3,High,High
+09-other+protocol+no-hit.png,other components + protocol level + no keyword hit,2,Medium,Medium
+10-protocol.png,protocol level,1,Medium,Medium
+11-protocol+no-hit.png,protocol level + no keyword hit,1,Medium,Medium
+12-affected+other+protocol.png,affected step + other components + protocol level,1,High,Medium

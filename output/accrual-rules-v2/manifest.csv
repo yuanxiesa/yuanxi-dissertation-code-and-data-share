@@ -1,0 +1,8 @@
+figure,c_1,c_2,interaction,tier
+01-other-x-affected.png,other components,affected step,no conflict,High
+02-protocol-x-affected.png,protocol level,affected step,no accrual,High
+03-no-hit-x-affected.png,no keyword hit,affected step,no accrual,High
+04-other-x-protocol.png,other components,protocol level,partial undercut,Medium
+05-other-x-no-hit.png,other components,no keyword hit,partial undercut,Medium
+06-protocol-x-no-hit.png,protocol level,no keyword hit,no accrual,Medium
+07-other-x-other.png,other components,other components,complete undercut,Negligible

@@ -1,0 +1,69 @@
+\documentclass[border=14pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{supportgreen}{HTML}{17634F}
+\definecolor{attackred}{HTML}{B71919}
+\definecolor{outgrey}{HTML}{9A9A9A}
+
+% Draft: High risk -- one occurrence scoped to the affected step is sufficient.
+%   r_5(y,c,w):  CitationScopedToOther(y,c,w) => not Use(y,w)   (each occurrence)
+%   r_use(y,c,w): CitationScopedTo(y,c,w) => Use(y,w)
+%   Use and not-Use rebut each other (ASPIC+); rule priority r_5 < r_use,
+%   so only the rebuttal by the r_use argument succeeds as a defeat.
+
+\tikzset{
+  claim/.style={draw=black,line width=1.2pt,rounded corners=9pt,fill=white,
+    minimum width=3.1cm,minimum height=1.3cm,align=center,inner xsep=11pt},
+  support/.style={claim,draw=supportgreen,fill=supportgreen!8},
+  attack/.style={claim,draw=attackred,fill=attackred!8},
+  justified/.style={line width=2.4pt},
+  defeated/.style={draw=outgrey,text=outgrey,fill=white,
+    dash pattern=on 5pt off 3pt},
+  inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+    double=white,double distance=1.5pt},
+  attackline/.style={line width=1.5pt,-{Bar[width=15pt]}},
+  rel/.style={font=\itshape\large},
+  conj/.style={draw,circle,line width=1pt,fill=white,inner sep=3.5pt},
+  occ/.style={font=\Large,inner sep=3pt,anchor=south west},
+}
+
+\begin{document}
+\begin{tikzpicture}[font=\Large]
+
+\node[font=\LARGE\bfseries,anchor=west] at (-10.6,5.2) {High};
+
+% c_2 ... c_n: any number of occurrences scoped to other steps
+\foreach \d in {.32,.16} {
+  \node[attack] at ($(-7.0,3.2)+(\d,\d)$)
+    {\phantom{$\mathrm{CitationScopedToOther}(y,c,w)$}};
+}
+\node[attack] (other) at (-7.0,3.2) {$\mathrm{CitationScopedToOther}(y,c,w)$};
+\node[occ] at ($(other.north west)+(0,.34)$) {$c_2,\dots,c_n$ \ (any number)};
+
+% c_1: a single occurrence scoped to the affected step
+\node[support,justified] (scoped) at (1.4,3.2) {$\mathrm{CitationScopedTo}(y,c_1,w)$};
+\node[occ] at ($(scoped.north west)+(0,.02)$) {$c_1$ \ (one occurrence)};
+
+\node[attack,defeated] (nonuse) at (-7.0,0) {$\neg\mathrm{Use}(y,w)$};
+\node[claim,justified] (use) at (1.4,0) {$\mathrm{Use}(y,w)$};
+\node[claim] (uw) at (6.4,2.1) {$\mathrm{U}(w)$};
+\node[conj] (and) at (6.4,0) {$\land$};
+\node[claim,justified,draw=attackred] (up) at (10.6,0) {$\mathrm{UP}(w,y)$};
+
+\draw[inference,outgrey] (other.south) --
+  node[right=5pt,text=outgrey] {$r_5(y,c,w)$} (nonuse.north);
+\draw[inference,supportgreen] (scoped.south) --
+  node[right=5pt,text=supportgreen] {$r_{\mathrm{use}}(y,c_1,w)$} (use.north);
+\draw[line width=1pt] (use.east) -- (and.west);
+\draw[line width=1pt] (uw.south) -- (and.north);
+\draw[inference] (and.east) -- node[below=5pt] {$r_{2b}(y,w)$} (up.west);
+
+% mutual rebuttal on Use(y,w); only the r_use argument's rebuttal succeeds
+\draw[attackline,supportgreen] ([yshift=7pt]use.west) --
+  node[rel,above=2pt] {rebuts (defeats)} ([yshift=7pt]nonuse.east);
+\draw[attackline,outgrey,dash pattern=on 5pt off 3pt] ([yshift=-7pt]nonuse.east) --
+  node[rel,below=2pt,text=outgrey] {rebuts (fails)} ([yshift=-7pt]use.west);
+\node[font=\large] at (-2.8,-1.85) {rule priority: $r_5 < r_{\mathrm{use}}$};
+
+\end{tikzpicture}
+\end{document}

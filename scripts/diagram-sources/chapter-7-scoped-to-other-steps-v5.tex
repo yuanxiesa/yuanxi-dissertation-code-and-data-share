@@ -1,0 +1,40 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{attackred}{HTML}{B71919}
+\begin{document}
+\begin{tikzpicture}[
+  font=\Large,
+  claim/.style={draw,line width=1.2pt,rounded corners=9pt,fill=white,
+    minimum width=3.1cm,minimum height=1.35cm,inner xsep=11pt},
+  attack/.style={claim,draw=attackred,fill=attackred!8},
+  inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+    double=white,double distance=1.5pt},
+  conjunction/.style={draw,circle,line width=1pt,inner sep=3.5pt}
+]
+% every citation occurrence c of y: drawn as a stack
+\foreach \d in {.3,.15} {
+  \node[attack] at (\d,5.95+\d) {\phantom{$\mathrm{CitationScopedToOther}(y,c,w)$}};
+  \node[attack] at (\d,3.25+\d) {\phantom{$\neg\mathrm{CitationScopedTo}(y,c,w)$}};
+}
+\node[attack] (other) at (0,5.95) {$\mathrm{CitationScopedToOther}(y,c,w)$};
+\node[attack] (excluded) at (0,3.25) {$\neg\mathrm{CitationScopedTo}(y,c,w)$};
+\node[font=\Large,anchor=south west] at ([yshift=8pt]other.north west)
+  {every $c \in C(y)$};
+\node[attack] (nonuse) at (0,0.55) {$\neg\mathrm{Use}(y,w)$};
+\node[claim] (use) at (0,-2.1) {$\mathrm{Use}(y,w)$};
+\node[claim] (unreliable) at (5.6,0.55) {$\mathrm{U}(w)$};
+\node[conjunction] (joint) at (5.6,-2.1) {$\land$};
+\node[claim] (propagation) at (10,-2.1) {$\mathrm{UP}(w,y)$};
+\draw[inference] (other.south) --
+  node[right=6pt] {$r_5(y,c,w)$} (excluded.north);
+\draw[inference] (excluded.south) --
+  node[right=6pt] {$r_6(y,w)$} (nonuse.north);
+\draw[attackred,line width=1.5pt,-{Bar[width=15pt]}] (nonuse.south) --
+  node[right=6pt,font=\itshape] {undermines} ([yshift=5pt]use.north);
+\draw[line width=1pt] (use.east) -- (joint.west);
+\draw[line width=1pt] (unreliable.south) -- (joint.north);
+\draw[inference] (joint.east) --
+  node[below=5pt] {$r_{2b}(y,w)$} (propagation.west);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,121 @@
+\documentclass[border=14pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{supportgreen}{HTML}{17634F}
+\definecolor{attackred}{HTML}{B71919}
+\definecolor{strictblue}{HTML}{284A73}
+\definecolor{outgrey}{HTML}{9A9A9A}
+
+\tikzset{
+  claim/.style={draw=black,line width=1.2pt,rounded corners=9pt,fill=white,
+    minimum width=3.0cm,minimum height=1.25cm,align=center,inner xsep=11pt},
+  support/.style={claim,draw=supportgreen,fill=supportgreen!8},
+  attack/.style={claim,draw=attackred,fill=attackred!8},
+  exception/.style={claim,draw=strictblue,fill=strictblue!7,font=\large},
+  % argument status
+  defeated/.style={draw=outgrey,text=outgrey,fill=white,dashed,dash pattern=on 5pt off 3pt},
+  unresolved/.style={dash pattern=on 1.5pt off 2.5pt,line width=1.4pt},
+  justified/.style={line width=2.2pt},
+  % links
+  inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+    double=white,double distance=1.5pt},
+  strict/.style={-{Stealth[length=9pt,width=9pt]},line width=1.3pt},
+  attackline/.style={line width=1.5pt,-{Bar[width=15pt]}},
+  rel/.style={font=\itshape\large},
+  conj/.style={draw,circle,line width=1pt,inner sep=3.5pt},
+  occ/.style={font=\LARGE,text=black,inner sep=4pt},
+  tier/.style={font=\LARGE\bfseries,anchor=west},
+  cond/.style={font=\large,anchor=west,text=black!75},
+}
+
+% Shared propagation chain: Use(y,w) -- AND(U(w)) --r2b--> UP(w,y)
+% #1 extra style for Use(y,w), #2 extra style for UP(w,y), #3 y-offset
+\newcommand{\chain}[3]{%
+  \node[claim,#1] (use) at (0,#3) {$\mathrm{Use}(y,w)$};
+  \node[claim] (uw) at (5.8,#3+2.7) {$\mathrm{U}(w)$};
+  \node[conj] (and) at (5.8,#3) {$\land$};
+  \node[claim,#2] (up) at (10.2,#3) {$\mathrm{UP}(w,y)$};
+  \draw[line width=1pt] (use.east) -- (and.west);
+  \draw[line width=1pt] (uw.south) -- (and.north);
+}
+
+\begin{document}
+\begin{tikzpicture}[font=\Large]
+
+% ====================================================== HIGH
+\node[tier] at (-13.6,5.0) {High};
+
+\chain{justified}{justified,draw=attackred}{0}
+\draw[inference] (and.east) -- node[below=5pt] {$r_{2b}(y,w)$} (up.west);
+
+\node[support] (c1) at (0,2.7) {$\mathrm{CitationScopedTo}(y,c,w)$};
+\node[occ,anchor=south west] at (c1.north west) {$c_1$};
+\draw[inference,supportgreen] (c1.south) -- node[rel,right=5pt] {supports} (use.north);
+
+\node[attack] (c2) at (-6.6,2.7) {$\neg\mathrm{CitationScopedTo}(y,c,w)$};
+\node[occ,anchor=south west] at (c2.north west) {$c_2$};
+\node[attack,defeated] (nonuse) at (-6.6,0) {$\neg\mathrm{Use}(y,w)$};
+\draw[inference,outgrey] (c2.south) -- coordinate[pos=.5] (u3mid)
+  node[right=5pt,pos=.2,text=outgrey] {$u_3$} (nonuse.north);
+\draw[attackline,outgrey,dashed] (nonuse.east) --
+  node[rel,above=3pt,text=outgrey] {would undermine} ([xshift=-3pt]use.west);
+
+\node[exception] (exc) at (-12.0,1.35)
+  {$c_1 \neq c_2$\\[2pt]\normalsize separate occurrences};
+\draw[attackline,strictblue] (exc.east) --
+  node[rel,above=3pt,text=strictblue] {undercuts} ([xshift=-1pt]u3mid);
+
+\draw[black!25,line width=.8pt] (-13.6,-2.0) -- (12.6,-2.0);
+
+% ====================================================== MEDIUM
+\begin{scope}[yshift=-7.6cm]
+\node[tier] at (-13.6,5.0) {Medium};
+
+\chain{unresolved}{unresolved}{0}
+\draw[inference,unresolved] (and.east) -- node[below=5pt] {$r_{2b}(y,w)$} (up.west);
+
+\node[claim,align=center] (c2m) at (-6.6,2.7)
+  {$\mathrm{Cite}(y,x)$ with no hit\\[1pt]\large or $\mathrm{ProtocolLevelCitation}(y,x)$};
+\node[occ,anchor=south west] at (c2m.north west) {$c_2$};
+\node[claim] (usex) at (-6.6,0) {$\mathrm{Use}(y,x)$};
+\draw[inference] (c2m.south) -- node[right=5pt] {$r_{2a}(y,x)$} (usex.north);
+\draw[-{Stealth[length=8pt]},line width=1.2pt,unresolved,black!55] (usex.east) --
+  node[rel,above=3pt,text=black!65] {scope of $c_2$ open} ([xshift=-3pt]use.west);
+\end{scope}
+
+\draw[black!25,line width=.8pt] (-13.6,-9.6) -- (12.6,-9.6);
+
+% ====================================================== NEGLIGIBLE
+\begin{scope}[yshift=-15.2cm]
+\node[tier] at (-13.6,5.0) {Negligible};
+
+\chain{defeated}{defeated}{0}
+\draw[inference,outgrey] (and.east) -- node[below=5pt,text=outgrey] {$r_{2b}(y,w)$} (up.west);
+
+% stacked boxes: every occurrence c_1 ... c_n
+\node[attack] at (-6.3,3.0) {\phantom{$\neg\mathrm{CitationScopedTo}(y,c,w)$}};
+\node[attack] at (-6.45,2.85) {\phantom{$\neg\mathrm{CitationScopedTo}(y,c,w)$}};
+\node[attack] (cn) at (-6.6,2.7) {$\neg\mathrm{CitationScopedTo}(y,c,w)$};
+\node[occ,anchor=south west] at ([yshift=6pt]cn.north west) {every $c_i$, $i=1,\dots,n$};
+\node[attack] (nonusen) at (-6.6,0) {$\neg\mathrm{Use}(y,w)$};
+\draw[inference] (cn.south) -- node[right=5pt] {$u_3$} (nonusen.north);
+\draw[attackline,attackred] (nonusen.east) --
+  node[rel,above=3pt,text=attackred] {undermines} ([xshift=-3pt]use.west);
+\end{scope}
+
+% ====================================================== LEGEND
+\begin{scope}[yshift=-18.3cm,font=\large]
+\node[claim,justified,minimum width=1.6cm,minimum height=.8cm] (l1) at (-12.4,0) {};
+\node[anchor=west] at (l1.east) {justified};
+\node[claim,unresolved,minimum width=1.6cm,minimum height=.8cm] (l2) at (-7.6,0) {};
+\node[anchor=west] at (l2.east) {open: no argument yet};
+\node[claim,defeated,minimum width=1.6cm,minimum height=.8cm] (l3) at (-0.6,0) {};
+\node[anchor=west,text=outgrey] at (l3.east) {defeated};
+\draw[inference] (4.2,0) -- (5.6,0);
+\node[anchor=west] at (5.7,0) {defeasible};
+\draw[attackline,black] (8.8,0) -- (10.2,0);
+\node[anchor=west] at (10.3,0) {attack};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

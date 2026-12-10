@@ -93,5 +93,5 @@ The `tabularx`/`booktabs` table of the seven pairs, with label `tab:pairwise-acc
 
 ## Other LaTeX supplied this session
 
-- Figure blocks for `protocol-level-citation`, `scoped-to-other-steps` and `background-citation` (with `u_5`), in the chapter's style: `[h]`, `alt={...}`, no Part tags. The PNGs must be copied from `output/defeasible-reasoning-v5/` to `dissertation/img/reasoning-vis/`.
+- Figure blocks for `protocol-level-citation`, `scoped-to-other-steps` and `background-citation` (with `u_5`), in the chapter's style: `[h]`, `alt={...}`, no Part tags. The user copies PNGs from `output/defeasible-reasoning-v5/` into their working version of the thesis; `dissertation/` here is a reference copy.
 - PDF/UA Part-tag wrapping of floats is deferred to one accessibility pass before final submission.

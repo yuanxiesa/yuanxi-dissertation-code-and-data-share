@@ -139,6 +139,41 @@ def render_v5():
         print(output_dir / f"{name}.png", "(copied from v4)")
 
 
+V6_CHAPTER_6 = ("awareness", "citation-to-propagation", "citation-use-propagation",
+                "introduction-only", "review")
+V6_CHAPTER_7 = ("boltzmann", "protocol-level-citation", "scoped-to-other-steps",
+                "rules-of-accrual", "background-citation", "citation-use-propagation")
+
+
+def render_v6():
+    """Render v6: Chapter 6 publication-level, Chapter 7 occurrence-level.
+
+    chapter-6/: Cite(y,x), r_1(y,x), r_2(y,x), u_1-u_3(y,x) (*-chapter-6.tex).
+    chapter-7/: v5 sources, Cite(y,x,c); only figures Chapter 7 uses (r_1 stays
+    publication-level, so awareness and citation-to-propagation are Chapter 6 only).
+    """
+    output_dir = OUTPUT.with_name("defeasible-reasoning-v6")
+    jobs = [("chapter-6", name, f"{name}-chapter-6") for name in V6_CHAPTER_6]
+    jobs += [("chapter-7", name, V5_SOURCES[name]) for name in V6_CHAPTER_7]
+    with tempfile.TemporaryDirectory(prefix="reasoning-diagrams-v6-") as directory:
+        work = Path(directory)
+        for chapter, name, stem in jobs:
+            target = output_dir / chapter
+            target.mkdir(parents=True, exist_ok=True)
+            result = subprocess.run(
+                ["pdflatex", "-interaction=nonstopmode", "-halt-on-error", str(SOURCES / f"{stem}.tex")],
+                cwd=work, capture_output=True, text=True,
+            )
+            if result.returncode:
+                raise RuntimeError(f"Could not render {stem}:\n{result.stdout[-4000:]}")
+            subprocess.run(
+                ["pdftoppm", "-png", "-singlefile", "-r", V5_RESOLUTION.get(name, "220"),
+                 str(work / f"{stem}.pdf"), str(target / name)],
+                check=True,
+            )
+            print(target / f"{name}.png")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--alt", action="store_true", help="Render alternate diagrams without rule summaries")
@@ -147,7 +182,12 @@ def main():
     versions.add_argument("--v3", action="store_true", help="Render alternate diagrams with double inference arrows")
     versions.add_argument("--v4", action="store_true", help="Render diagrams with explicit source unreliability")
     versions.add_argument("--v5", action="store_true", help="Render diagrams with occurrence-indexed citation scope")
+    versions.add_argument("--v6", action="store_true",
+                          help="Render Chapter 6 (publication-level) and Chapter 7 (occurrence-level) diagrams")
     args = parser.parse_args()
+    if args.v6:
+        render_v6()
+        return
     if args.v5:
         render_v5()
         return

@@ -1,0 +1,11 @@
+row,figure,c_1,c_2,tier
+1,01-affected-x-affected.png,Affected Component,Affected Component,High
+2,02-affected-x-other.png,Affected Component,Other Steps,High
+3,03-affected-x-protocol.png,Affected Component,Protocol Level,High
+4,04-affected-x-no-match.png,Affected Component,No Keyword Match,High
+5,05-other-x-protocol.png,Other Steps,Protocol Level,Medium
+6,06-other-x-no-match.png,Other Steps,No Keyword Match,Medium
+7,07-protocol-x-no-match.png,Protocol Level,No Keyword Match,Medium
+8,08-protocol-x-protocol.png,Protocol Level,Protocol Level,Medium
+9,09-no-match-x-no-match.png,No Keyword Match,No Keyword Match,Medium
+10,10-other-x-other.png,Other Steps,Other Steps,Negligible

@@ -1,0 +1,7 @@
+row,figure,c_1,c_2,use_status,tier
+1,01-affected-x-affected.png,Affected Component,Affected Component,justified,High
+2,02-affected-x-other.png,Affected Component,Other Steps,justified,High
+3,03-affected-x-no-match.png,Affected Component,No Keyword Match,justified,High
+4,04-other-x-no-match.png,Other Steps,No Keyword Match,unresolved,Medium
+5,05-no-match-x-no-match.png,No Keyword Match,No Keyword Match,unresolved,Medium
+6,06-other-x-other.png,Other Steps,Other Steps,defeated,Negligible

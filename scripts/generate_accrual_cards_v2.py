@@ -89,7 +89,7 @@ NOUN = {A: "the affected component", O: "other steps", N: "no keyword match"}
 KIND = {A: A, O: O, N: N, P: N}
 
 
-RESOLVING = "lacks the resolving power to tell whether the affected component was used"
+COUNTED = "is counted as no keyword match"
 
 
 def explanation(present, counts):
@@ -101,8 +101,7 @@ def explanation(present, counts):
         if t == N:
             return f"{n} {'have' if many else 'has'} no keyword match"
         if t == P:
-            return (f"{n} {'are protocol-level citations whose keywords lack' if many else 'is a protocol-level citation whose keyword lacks'}"
-                    " the resolving power to tell whether the affected component was used")
+            return f"{n} {'are protocol-level citations' if many else 'is a protocol-level citation'} (counted as no keyword match)"
         return f"{n} {'point' if many else 'points'} to {NOUN[t]}"
     parts = [phrase(t) for t in (A, O, P, N) if counts.get(t)]
     listed = ", ".join(parts[:-1]) + (", and " if len(parts) > 2 else " and ") + parts[-1] \
@@ -112,9 +111,13 @@ def explanation(present, counts):
     else:
         text = [f"This publication cites the WJH protocol in {total} contexts: {listed}."]
     also = counts.get("_alsoP", 0)
-    if also:
+    if also and total == 1:
+        text.append(f"That context also contains a protocol-level keyword, which {COUNTED}. "
+                    f"Within one citation, the {'affected-component' if counts.get(A) else 'other-steps'} "
+                    "keyword decides.")
+    elif also:
         text.append(f"{'One' if also == 1 else also} of {'these contexts' if total > 1 else 'them'} also "
-                    f"contain{'s' if also == 1 else ''} a protocol-level keyword, which {RESOLVING}.")
+                    f"contain{'s' if also == 1 else ''} a protocol-level keyword, which {COUNTED}.")
     text.append("Contexts of the same kind repeat the same argument, so only the kinds need comparing."
                 if total > 1 else "")
     if present == {A, O, N}:
@@ -157,7 +160,8 @@ def card_tex(doi, label, title, contexts, version=None):
         counts[decide] = counts.get(decide, 0) + 1
         if P in types and decide != P:
             counts["_alsoP"] = counts.get("_alsoP", 0) + 1
-        note = "keyword lacks resolving power" if decide == P else "protocol-level keyword lacks resolving power"
+        note = ("counted as No Keyword Match" if decide == P
+                else "the protocol-level keyword is counted as no keyword match")
         shown_types = " and ".join(t + (f" ({note})" if t == P else "") for t in types)
         blocks.append(rf"\textbf{{Context {number} ({escape_context_tex(context_id)})}}\par "
                       rf"{{\small\itshape {shown_types}}}\par " + highlight(sentence)

@@ -166,3 +166,5 @@ Outline offered for "Assessment of publications that need accrual":
 
 - The four cases: version and label (see Resume here).
 - Committing today's work. Nothing from today is committed: the scripts (v5 figures, v5 drafts, cards v2), the outputs, and this note.
+
+The four cases were later decided, and the cards re-rendered: see [the four-case session](2026-12-11-chapter7-accrual-cards-four-cases.md).

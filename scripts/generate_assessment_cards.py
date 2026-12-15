@@ -21,7 +21,7 @@ DEMO_DOIS = ['10.1002/chir.23189', '10.1002/mrc.5234', '10.1002/mrc.4130',
              '10.1002/anie.201706532', '10.1007/s12272-020-01277-4']
 DIAGRAMS = {'Aware': 'awareness.png',
             'Review': 'review.png', 'IntroOnly': 'introduction-only.png'}
-DIAGRAM_DIR = ROOT / 'output/defeasible-reasoning-v4'
+DIAGRAM_DIR = ROOT / 'output/defeasible-reasoning-v7/chapter-6'
 
 
 def escape(text):

@@ -1,0 +1,60 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{attackred}{HTML}{B71919}
+% ALT (recreated 2026-12-12 from a 2026-12-08 screenshot): stacked undercutter with
+% "any c in C(y,x)". Superseded the same day by the single-instance convention.
+% v5, undercut version (2026-12-08):
+%   r_5(y,x,c,w): Cite(y,x,c) AND IsPartOf(w,x) => Use(y,w)
+%   u_4(y,x,c,w): CitationScopedToOther(y,x,c,w) => not r_5(y,x,c,w)
+%   r_3(y,w):     Use(y,w) AND U(w) => UP(w,y)
+\begin{document}
+\begin{tikzpicture}[
+  font=\Large,
+  claim/.style={draw,line width=1.2pt,rounded corners=9pt,fill=white,
+    minimum width=3.1cm,minimum height=1.35cm,inner xsep=11pt},
+  attack/.style={claim,draw=attackred,fill=attackred!8},
+  inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+    double=white,double distance=1.5pt},
+  conjunction/.style={draw,circle,line width=1pt,inner sep=3.5pt},
+  defeated/.style={draw=attackred,text=attackred,dash pattern=on 5pt off 3pt},
+  defline/.style={draw=attackred,dash pattern=on 5pt off 3pt}
+]
+\node[claim] (cite) at (0,1.15) {$\mathrm{Cite}(y,x,c)$};
+\node[claim] (part) at (0,-1.15) {$\mathrm{IsPartOf}(w,x)$};
+\node[conjunction] (premises) at (3.3,0) {$\land$};
+\node[claim,defeated] (use) at (10.6,0) {$\mathrm{Use}(y,w)$};
+\node[claim] (unreliable) at (14.2,3.1) {$\mathrm{U}(w)$};
+\node[conjunction] (joint) at (14.2,0) {$\land$};
+\node[claim,defeated] (propagation) at (18.2,0) {$\mathrm{UP}(w,y)$};
+
+\draw[line width=1pt] (cite.east) -| (premises.north);
+\draw[line width=1pt] (part.east) -| (premises.south);
+\draw[inference,defline] (premises.east) --
+  node[below=5pt,text=attackred] {$r_5(y,x,c,w)$} (use.west);
+\draw[line width=1pt] (use.east) -- (joint.west);
+\draw[line width=1pt] (unreliable.south) -- (joint.north);
+\draw[inference,attackred] (joint.east) --
+  node[below=5pt,text=attackred] {$r_3(y,w)$} (propagation.west);
+
+% the occurrence c scoped to other components undercuts its own r_5 instance
+\coordinate (undercut) at ($(premises.east)!.5!(use.west)+(0,0.25)$);
+\foreach \d in {0.30,0.15} {
+  \node[attack] at ($(undercut)+(\d,3.3+\d)$)
+    {\phantom{$\mathrm{CitationScopedToOther}(y,x,c,w)$}};
+}
+\node[attack] (other) at ($(undercut)+(0,3.3)$)
+  {$\mathrm{CitationScopedToOther}(y,x,c,w)$};
+\node[font=\Large,anchor=south west] at ([yshift=12pt]other.north west)
+  {any $c \in C(y,x)$};
+\draw[attackred,line width=1.5pt,-{Bar[width=15pt]}] (other.south) --
+  node[right=6pt] {$u_4(y,x,c,w)$: \textit{undercuts}} (undercut);
+% status: u_4 removes the only argument for Use(y,w), so Use(y,w) and UP(w,y) are defeated
+\begin{scope}[yshift=-3.4cm,font=\large]
+\node[claim,defeated,minimum width=1.6cm,minimum height=.8cm,anchor=west] (m1) at (-1.6,0) {};
+\node[anchor=west,text=attackred] (l1) at (m1.east) {defeated};
+\draw[inference] ([xshift=1.2cm]l1.east) -- ++(1.4,0) node[anchor=west,black] (l2) {defeasible inference};
+\draw[attackred,line width=1.5pt,-{Bar[width=15pt]},draw=black] ([xshift=1.2cm]l2.east) -- ++(1.4,0) node[anchor=west,text=black] {undercut};
+\end{scope}
+\end{tikzpicture}
+\end{document}

@@ -285,6 +285,50 @@ def figure_scoped_other():
     return "\n".join(t)
 
 
+def figure_no_match():
+    """No keyword match in the schema layout: r_5 and r_6 rebut, everything unresolved (Medium)."""
+    top = CH6_TOP
+    t = [v4.PRE]
+    t.append(r"\node[claim] (cite) at (-1.6,0.95) {$\mathrm{Cite}(y,x,c)$};")
+    t.append(r"\node[claim] (part) at (-1.6,-0.95) {$\mathrm{IsPartOf}(w,x)$};")
+    t.append(r"\node[conj] (prem) at (1.6,0) {$\land$};")
+    t.append(r"\draw[line width=1pt] (cite.east) -| (prem.north);")
+    t.append(r"\draw[line width=1pt] (part.east) -| (prem.south);")
+    t.append(r"\node[claim,undec] (use) at (9.2,0) {$\mathrm{Use}(y,w)$};")
+    t.append(r"\node[claim,undec] (neg) at (9.2,-2.9) {$\neg\mathrm{Use}(y,w)$};")
+    t.append(r"\node[conj] (and) at (12.6,0) {$\land$};")
+    t.append(rf"\node[claim] (uw) at (12.6,{top}) {{$\mathrm{{U}}(w)$}};")
+    t.append(r"\node[claim,undec] (up) at (16.4,0) {$\mathrm{UP}(w,y)$};")
+    t.append(r"\draw[inference,undecamber] (prem.east) -- node[above=4pt,text=undecamber] "
+             r"{$r_5(y,x,c,w)$} (use.west);")
+    t.append(r"\draw[inference,undecamber] (prem.-45) -- ++(0.45,-0.45) |- "
+             r"node[pos=.75,below=4pt,text=undecamber] {$r_6(y,x,c,w)$} (neg.west);")
+    t.append(r"\draw[rebut,undecamber] (use.south) -- "
+             r"node[right=6pt,rel,text=undecamber] {rebut} (neg.north);")
+    t.append(r"\draw[line width=1pt] (use.east) -- (and.west);")
+    t.append(r"\draw[line width=1pt] (uw.south) -- (and.north);")
+    t.append(r"\draw[inference,undecamber] (and.east) -- node[below=5pt,text=undecamber] "
+             r"{$r_3(y,w)$} (up.west);")
+    t.append(r"\path (part.west); \pgfgetlastxy{\lx}{\ly}")
+    t.append(rf"\node[font=\LARGE\bfseries,anchor=west] at (\lx,{top + 2.0}) {{No Keyword Match}};")
+    t.append(rf"\node[font=\Large,anchor=west] at (\lx,{top + 1.1:.2f}) "
+             r"{$\mathrm{UP}(w,y)$ unresolved, at Medium Risk};")
+    box = r"\node[claim,undec,minimum width=1.6cm,minimum height=.8cm,anchor=west] (m) at (0,0) {};"
+    items = [(box, "unresolved", "text=undecamber", True),
+             (r"\draw[inference] (0,0) -- (1.4,0) coordinate (m);", "defeasible inference", "", False),
+             (r"\draw[rebut] (0,0) -- (1.4,0) coordinate (m);", "rebut", "", False)]
+    t.append(r"\begin{scope}[yshift=-4.7cm,font=\large]")
+    t.append(r"\coordinate (prev) at ($(\lx,0)+(0.2,0)$);")
+    for i, (mark, text, colour, is_box) in enumerate(items):
+        gap = "0" if i == 0 else "1.2cm"
+        t.append(rf"\begin{{scope}}[shift={{([xshift={gap}]prev)}}] {mark} \end{{scope}}")
+        t.append(rf"\node[anchor=west,{colour}] (lab{i}) at ({'m.east' if is_box else 'm'}) {{{text}}};")
+        t.append(rf"\coordinate (prev) at (lab{i}.east);")
+    t.append(r"\end{scope}")
+    t.append("\\end{tikzpicture}\n\\end{document}\n")
+    return "\n".join(t)
+
+
 def main():
     import argparse
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
@@ -300,6 +344,7 @@ def main():
         jobs.append(("protocol-level-citation", figure_protocol(), OUTPUT))
         jobs.append(("boltzmann", figure_protocol("w", "Affected Component"), OUTPUT))
         jobs.append(("scoped-to-other-steps", figure_scoped_other(), OUTPUT))
+        jobs.append(("no-keyword-match", figure_no_match(), OUTPUT))
     with tempfile.TemporaryDirectory(prefix="reasoning-diagrams-v7-") as directory:
         render(jobs, Path(directory))
 

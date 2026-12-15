@@ -37,6 +37,22 @@ def message_tex(text):
                    for i, part in enumerate(text.split('**')))
 
 
+def title_tex(raw):
+    # Keep <sup>/<sub> from the metadata as math scripts; drop other tags.
+    # A leading superscript (e.g. "<sup>1</sup> H NMR") attaches to the next word.
+    parts = re.split(r'<(sup|sub)>(.*?)</\1>', raw)
+    out = []
+    for i in range(0, len(parts), 3):
+        text = html.unescape(re.sub(r'<[^>]+>', '', parts[i]))
+        if i and parts[i - 2] == 'sup' and (out[-2] == '' or out[-2].endswith(' ')):
+            text = text.lstrip()
+        out.append(escape(text))
+        if i + 1 < len(parts):
+            mark = '^' if parts[i + 1] == 'sup' else '_'
+            out.append('$' + mark + '{' + escape(html.unescape(parts[i + 2])) + '}$')
+    return ''.join(out)
+
+
 def read_rows(path):
     with path.open(encoding='utf-8-sig', newline='') as stream:
         return list(csv.DictReader(stream))
@@ -54,7 +70,6 @@ def card_tex(row, metadata):
     messages = [m.replace('Publication ' + row['tag'] + ' (DOI:',
                           'Publication ' + publication_label + ' (DOI:')
                 for m in messages]
-    title = html.unescape(re.sub(r'<[^>]+>', '', metadata['Title']))
     diagrams = [name for flag, name in DIAGRAMS.items() if row[flag] == 'y']
     visualization = '\n\\par\\vspace{6pt}\n'.join(
         r'\includegraphics[width=\linewidth]{\detokenize{' + str(DIAGRAM_DIR / name) + '}}'
@@ -63,12 +78,13 @@ def card_tex(row, metadata):
     if not diagrams:
         visualization += r'\par\smallskip{\centering No identified defeater\par}'
     justification = '\n\\par\\vspace{\\baselineskip}\n'.join(message_tex(m) for m in messages)
-    return assessment_card_tex(author, title, row['DOI'], justification, visualization, row['verdict'])
+    return assessment_card_tex(author, title_tex(metadata['Title']), row['DOI'], justification,
+                               visualization, row['verdict'], title_is_tex=True)
 
 
 def assessment_card_tex(label, title, doi, justification, visualization, verdict,
                         *, visualization_heading=r"\textbf{Reasoning Visualization}\par",
-                        single_column=False):
+                        single_column=False, title_is_tex=False):
     width = "4.15in" if single_column else "6.7in"
     if single_column:
         body = (
@@ -95,7 +111,7 @@ def assessment_card_tex(label, title, doi, justification, visualization, verdict
 \begin{document}\begin{preview}
 \fcolorbox{ink}{white}{\begin{minipage}{''' + width + r'''}
 {\Large\bfseries Assessment Card}\par
-\textbf{''' + escape(label) + '}\\par\n\\textit{' + escape(title) + r'''}\par
+\textbf{''' + escape(label) + '}\\par\n\\textit{' + (title if title_is_tex else escape(title)) + r'''}\par
 {\small DOI: ''' + escape(doi) + r'''}\par
 \vspace{8pt}{\color{ink}\hrule}\vspace{12pt}
 ''' + body + r'''
